@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#0D1B2A"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="20" y="20" width="270" height="140" rx="8" fill="none" stroke="#C9A227" stroke-width="2"/>
+    <text x="30" y="55" fill="#888888" font-size="16">SPY</text>
+    <text x="30" y="100" fill="#C9A227" font-size="40" font-weight="bold">$728,32</text>
+    <text x="30" y="130" fill="#888888" font-size="14">−6,8 % fra 52w top · P/E 23,2</text>
+    <text x="30" y="150" fill="#40826D" font-size="14">+5,6 % uge</text>
+    
+    <rect x="310" y="20" width="270" height="140" rx="8" fill="none" stroke="#C9A227" stroke-width="2"/>
+    <text x="320" y="55" fill="#888888" font-size="16">QQQ</text>
+    <text x="320" y="100" fill="#C9A227" font-size="40" font-weight="bold">$650,99</text>
+    <text x="320" y="130" fill="#888888" font-size="14">−14,7 % fra top · P/E 26,8</text>
+    <text x="320" y="150" fill="#40826D" font-size="14">Ud af bjørnemarked</text>
+    
+    <rect x="20" y="180" width="270" height="140" rx="8" fill="none" stroke="#C9A227" stroke-width="2"/>
+    <text x="30" y="215" fill="#888888" font-size="16">SMH (chips)</text>
+    <text x="30" y="260" fill="#C9A227" font-size="40" font-weight="bold">$440,06</text>
+    <text x="30" y="290" fill="#ff6666" font-size="14">−34,5 % fra 52w top</text>
+    <text x="30" y="310" fill="#40826D" font-size="14">+10,0 % uge</text>
+    
+    <rect x="310" y="180" width="270" height="140" rx="8" fill="none" stroke="#888888" stroke-width="2"/>
+    <text x="320" y="215" fill="#888888" font-size="16">Vurdering</text>
+    <text x="320" y="260" fill="#ffffff" font-size="28" font-weight="bold">Ingen anbefaling</text>
+    <text x="320" y="295" fill="#888888" font-size="14">QQQ's laveste lukke var kun</text>
+    <text x="320" y="315" fill="#888888" font-size="14">én uge siden ($608,45)</text>
+    
+    <text x="20" y="360" fill="#ffffff" font-size="16">Vi vil se en pullback der holder over sidste uges lav</text>
+    <text x="20" y="385" fill="#666666" font-size="12">Lukke 27. november 2026 · Yahoo Finance</text>
+  </g>
+</svg>

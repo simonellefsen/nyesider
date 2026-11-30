@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#0D1B2A"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="20" y="20" width="175" height="110" rx="8" fill="none" stroke="#C9A227" stroke-width="2"/>
+    <text x="30" y="50" fill="#888888" font-size="14">S&amp;P 500</text>
+    <text x="30" y="90" fill="#C9A227" font-size="28" font-weight="bold">+5,6 %</text>
+    <text x="30" y="115" fill="#666666" font-size="12">Bedste uge siden apr. 2025</text>
+    
+    <rect x="210" y="20" width="175" height="110" rx="8" fill="none" stroke="#C9A227" stroke-width="2"/>
+    <text x="220" y="50" fill="#888888" font-size="14">Nasdaq</text>
+    <text x="220" y="90" fill="#C9A227" font-size="28" font-weight="bold">+6,7 %</text>
+    <text x="220" y="115" fill="#666666" font-size="12">STOXX 600 +2,9 %</text>
+    
+    <rect x="400" y="20" width="175" height="110" rx="8" fill="none" stroke="#C9A227" stroke-width="2"/>
+    <text x="410" y="50" fill="#888888" font-size="14">NVDA mandag</text>
+    <text x="410" y="90" fill="#C9A227" font-size="28" font-weight="bold">+31,5 %</text>
+    <text x="410" y="115" fill="#666666" font-size="12">Huang tilbage som CEO</text>
+    
+    <rect x="20" y="150" width="175" height="110" rx="8" fill="none" stroke="#ff6666" stroke-width="2"/>
+    <text x="30" y="180" fill="#888888" font-size="14">ROCK-B exit</text>
+    <text x="30" y="220" fill="#ff6666" font-size="28" font-weight="bold">−6,5 %</text>
+    <text x="30" y="245" fill="#666666" font-size="12">Guide-down = ud</text>
+    
+    <rect x="210" y="150" width="175" height="110" rx="8" fill="none" stroke="#40826D" stroke-width="2"/>
+    <text x="220" y="180" fill="#888888" font-size="14">24 aktive</text>
+    <text x="220" y="220" fill="#40826D" font-size="28" font-weight="bold">+10,3 %</text>
+    <text x="220" y="245" fill="#666666" font-size="12">Siden publikation</text>
+    
+    <rect x="400" y="150" width="175" height="110" rx="8" fill="none" stroke="#888888" stroke-width="2"/>
+    <text x="410" y="180" fill="#888888" font-size="14">Nye kandidater</text>
+    <text x="410" y="220" fill="#ffffff" font-size="28" font-weight="bold">0</text>
+    <text x="410" y="245" fill="#666666" font-size="12">Vi venter</text>
+    
+    <text x="20" y="310" fill="#ffffff" font-size="18">Rockwool skar EBIT-margin-guiden</text>
+    <text x="20" y="335" fill="#888888" font-size="14">Nr. 3's regel (LULU): guide-down = invalideret</text>
+    <text x="20" y="360" fill="#888888" font-size="14">SGO +6,5 % over exit · FISV +12,8 % over exit</text>
+    <text x="20" y="385" fill="#666666" font-size="12">Aktier med Grok nr. 15 · 30. november 2026</text>
+  </g>
+</svg>

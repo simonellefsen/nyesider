@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#0D1B2A"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="20" y="20" width="175" height="110" rx="8" fill="none" stroke="#ff6666" stroke-width="2"/>
+    <text x="30" y="50" fill="#888888" font-size="14">ROCK-B exit</text>
+    <text x="30" y="90" fill="#ff6666" font-size="28" font-weight="bold">−6,5 %</text>
+    <text x="30" y="115" fill="#666666" font-size="12">Guide-down = ud</text>
+    
+    <rect x="210" y="20" width="175" height="110" rx="8" fill="none" stroke="#40826D" stroke-width="2"/>
+    <text x="220" y="50" fill="#888888" font-size="14">24 aktive</text>
+    <text x="220" y="90" fill="#40826D" font-size="28" font-weight="bold">+10,3 %</text>
+    <text x="220" y="115" fill="#666666" font-size="12">18 af 24 i plus</text>
+    
+    <rect x="400" y="20" width="175" height="110" rx="8" fill="none" stroke="#C9A227" stroke-width="2"/>
+    <text x="410" y="50" fill="#888888" font-size="14">Uge (25 start)</text>
+    <text x="410" y="90" fill="#C9A227" font-size="28" font-weight="bold">+4,4 %</text>
+    <text x="410" y="115" fill="#666666" font-size="12">24 af 25 i plus</text>
+    
+    <rect x="20" y="150" width="175" height="110" rx="8" fill="none" stroke="#40826D" stroke-width="2"/>
+    <text x="30" y="180" fill="#888888" font-size="14">SGO.PA</text>
+    <text x="30" y="220" fill="#40826D" font-size="28" font-weight="bold">+6,5 %</text>
+    <text x="30" y="245" fill="#666666" font-size="12">Over exit €70</text>
+    
+    <rect x="210" y="150" width="175" height="110" rx="8" fill="none" stroke="#40826D" stroke-width="2"/>
+    <text x="220" y="180" fill="#888888" font-size="14">FISV</text>
+    <text x="220" y="220" fill="#40826D" font-size="28" font-weight="bold">+12,8 %</text>
+    <text x="220" y="245" fill="#666666" font-size="12">Over exit $54,50</text>
+    
+    <rect x="400" y="150" width="175" height="110" rx="8" fill="none" stroke="#40826D" stroke-width="2"/>
+    <text x="410" y="180" fill="#888888" font-size="14">INTU</text>
+    <text x="410" y="220" fill="#40826D" font-size="28" font-weight="bold">+6,6 %</text>
+    <text x="410" y="245" fill="#666666" font-size="12">Over niveau $255</text>
+    
+    <text x="20" y="310" fill="#ffffff" font-size="18">Rockwool EBIT-margin: ~12 % (fra 13−14 %)</text>
+    <text x="20" y="335" fill="#888888" font-size="14">SGO/ROCK overlap væk · 11 prisniveauer holdt</text>
+    <text x="20" y="360" fill="#888888" font-size="14">Bedste: WKL +33,8 %, SAN +31,9 %, PHIA +25,6 %</text>
+    <text x="20" y="385" fill="#666666" font-size="12">Lukke 27. november 2026 · Yahoo Finance</text>
+  </g>
+</svg>
