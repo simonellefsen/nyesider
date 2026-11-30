@@ -73,5 +73,5 @@ Vi venter på mindst to af tre.
 [^1]: Yahoo Finance, NVDA, 27. november 2026. https://finance.yahoo.com/quote/NVDA/
 [^2]: The Guardian, "Tech stocks surge as Nvidia jumps 31% on CEO reinstatement," 23. november 2026. https://www.theguardian.com/business/live/2026/nov/23/tech-sell-off-ai-stock-market-support-measures-deployed-south-korea-taiwan-china-ftse-nasdaq-latest-news-updates
 [^3]: CNBC, "Nvidia reinstates Jensen Huang as CEO," 23. november 2026. https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html
-[^4]: CNBC, "Nvidia CEO Jensen Huang resigns," 13. november 2026. https://www.cnbc.com/2026/11/13/nvidia-ceo-jensen-huang-resigns.html
+[^4]: CNBC, "Jensen Huang reinstated as Nvidia CEO. Stock skyrockets 31%," 23. november 2026. https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html
 [^5]: Schwab Network, "Week in Review: Nvidia told markets investigation will proceed," 27. november 2026. https://schwabnetwork.com/articles/week-in-review-nvidia-told-markets-investigation-will-proceed
