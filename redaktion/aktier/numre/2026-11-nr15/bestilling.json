@@ -1,0 +1,202 @@
+{
+  "magazine": "aktier",
+  "issue": "2026-11-nr15",
+  "issueTheme": "Rockwool skærer i prognosen — vi sælger efter vores egen regel, mens markedet har sin bedste uge siden april 2025",
+  "budget": {
+    "articles": 7,
+    "wordsPerArticle": [300, 1150],
+    "targetPages": 10,
+    "note": "Én exit: ROCK-B.CO (guide-down regel, som LULU i nr. 3). Ingen nye kandidater. 24 aktive efter dette nummer. Bedste uge siden april 2025. Nvidia +31,5 % mandag. SGO og FISV langt fra exit."
+  },
+  "opgaver": [
+    {
+      "slug": "leder",
+      "order": 1,
+      "section": "Leder",
+      "brief": {
+        "angle": "Bedste uge siden april 2025: S&P +5,6 %, Nasdaq +6,7 %. Huang tilbage. Rockwool guide-down = exit (nr. 3 regel). 24 aktive. Vi køber intet.",
+        "words": [280, 360],
+        "mustCite": 3,
+        "format": "leder"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 320,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-11-30",
+        "citations": 3,
+        "editorNote": "Editor-led. Reuters/Investing.com, CNBC, Rockwool citeret."
+      }
+    },
+    {
+      "slug": "markedet",
+      "order": 2,
+      "section": "Markedet",
+      "brief": {
+        "angle": "S&P +5,60 % til 7.297 (bedste uge siden apr 2025). Nasdaq +6,68 %. STOXX 600 +2,91 %. Mandag +4,7 % (Huang). VIX 23,81. Fed-hike priset.",
+        "words": [540, 620],
+        "mustCite": 5,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 580,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-11-30",
+        "citations": 5,
+        "editorNote": "Editor-led. Reuters/Investing.com, T. Rowe Price, CNBC, Dow Jones/Morningstar, Morningstar citeret."
+      }
+    },
+    {
+      "slug": "tallet",
+      "order": 3,
+      "section": "Tallet",
+      "brief": {
+        "angle": "NVDA +31,5 % mandag ($125,53→$165,05). Huang genindført. Uge +19,9 % til $150,49. Stadig −38 % fra top. SEC uafklaret. Følger, ikke køb.",
+        "words": [480, 560],
+        "mustCite": 5,
+        "format": "tallet"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 520,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-11-30",
+        "citations": 5,
+        "editorNote": "Editor-led. Yahoo Finance, The Guardian, CNBC (2×), Schwab Network citeret."
+      }
+    },
+    {
+      "slug": "portefoeljen",
+      "order": 4,
+      "section": "Porteføljen",
+      "brief": {
+        "angle": "ROCK-B exit DKK 178 (25. nov, guide-down). Nr. 3 regel (LULU). Tab −6,5 %. Prisniveau holdt, tese holdt ikke. 24 aktive +10,3 %. Uge +4,4 %, 24/25 i plus. SGO +6,5 % over exit, FISV +12,8 %. CPH: kun NOVO-B og RBREW.",
+        "words": [1050, 1200],
+        "mustCite": 2,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 1150,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-11-30",
+        "citations": 2,
+        "editorNote": "Editor-led. Rockwool Q3 release, DR citeret."
+      }
+    },
+    {
+      "slug": "etferne",
+      "order": 5,
+      "section": "ETF'erne",
+      "brief": {
+        "angle": "SPY $728, −6,8 % fra top, P/E 23,2. QQQ $651, −14,7 % (ud af bjørnemarked). SMH +10 %. Ingen anbefaling: QQQ's laveste lukke var én uge siden.",
+        "words": [280, 360],
+        "mustCite": 0,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 320,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-11-30",
+        "citations": 0,
+        "editorNote": "Editor-led. Alle tal fra Yahoo Finance."
+      }
+    },
+    {
+      "slug": "folgelisten",
+      "order": 6,
+      "section": "Rygtebørsen",
+      "brief": {
+        "angle": "NVDA: CEO opfyldt, men 3 lavere lukker efter mandag — ingen højere lav. Vinci: Senatet vedtog motorvejsskat, budget ikke endeligt. PRX ny bund. GIS rapport 17. dec. LKQ/GLE.PA nye på skærm. ROCK-B på no-re-entry-listen.",
+        "words": [440, 520],
+        "mustCite": 5,
+        "format": "rygteboersen"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 480,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-11-30",
+        "citations": 5,
+        "editorNote": "Editor-led. CNBC, Le Figaro/AFP, Vinci, RTT News, Bloomberg/Moneyweb citeret."
+      }
+    },
+    {
+      "slug": "bagsnit",
+      "order": 7,
+      "section": "Bagsnit",
+      "brief": {
+        "angle": "Selvkritik: missede NVDA +31,5 % (regel kostede gevinst), solgte ROCK-B efter fald (tese, ikke pris). Nr. 15 scorecard. Kalender nr. 16. Disclaimer.",
+        "words": [340, 420],
+        "mustCite": 0,
+        "format": "bagsnit"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 380,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-11-30",
+        "citations": 0,
+        "editorNote": "Editor-led. Disclaimer + selvkritik, ingen fodnoter påkrævet."
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#0D1B2A"/>
+  <g font-family="system-ui, sans-serif">
+    <rect x="20" y="20" width="175" height="110" rx="8" fill="none" stroke="#C9A227" stroke-width="2"/>
+    <text x="30" y="50" fill="#888888" font-size="14">NVDA</text>
+    <text x="30" y="80" fill="#C9A227" font-size="22" font-weight="bold">$150,49</text>
+    <text x="30" y="100" fill="#888888" font-size="12">CEO opfyldt</text>
+    <text x="30" y="115" fill="#888888" font-size="12">Venter højere lav</text>
+    
+    <rect x="210" y="20" width="175" height="110" rx="8" fill="none" stroke="#C9A227" stroke-width="2"/>
+    <text x="220" y="50" fill="#888888" font-size="14">DG.PA (Vinci)</text>
+    <text x="220" y="80" fill="#C9A227" font-size="22" font-weight="bold">€115,40</text>
+    <text x="220" y="100" fill="#888888" font-size="12">Højere lav bekræftet</text>
+    <text x="220" y="115" fill="#888888" font-size="12">Venter budget</text>
+    
+    <rect x="400" y="20" width="175" height="110" rx="8" fill="none" stroke="#C9A227" stroke-width="2"/>
+    <text x="410" y="50" fill="#888888" font-size="14">GIS</text>
+    <text x="410" y="80" fill="#C9A227" font-size="22" font-weight="bold">$35,85</text>
+    <text x="410" y="100" fill="#888888" font-size="12">Fwd P/E 11,4</text>
+    <text x="410" y="115" fill="#888888" font-size="12">Rapport 17. dec</text>
+    
+    <rect x="20" y="150" width="175" height="110" rx="8" fill="none" stroke="#888888" stroke-width="2"/>
+    <text x="30" y="180" fill="#888888" font-size="14">PRX.AS (Prosus)</text>
+    <text x="30" y="210" fill="#ffffff" font-size="22" font-weight="bold">€31,33</text>
+    <text x="30" y="230" fill="#888888" font-size="12">Ny 1-års bund</text>
+    <text x="30" y="245" fill="#888888" font-size="12">Venter højere lav</text>
+    
+    <rect x="210" y="150" width="175" height="110" rx="8" fill="none" stroke="#888888" stroke-width="2"/>
+    <text x="220" y="180" fill="#888888" font-size="14">LKQ (ny på skærm)</text>
+    <text x="220" y="210" fill="#ffffff" font-size="22" font-weight="bold">$19,86</text>
+    <text x="220" y="230" fill="#888888" font-size="12">Fwd P/E 8,5</text>
+    <text x="220" y="245" fill="#888888" font-size="12">Højere lav bekræftet</text>
+    
+    <rect x="400" y="150" width="175" height="110" rx="8" fill="none" stroke="#888888" stroke-width="2"/>
+    <text x="410" y="180" fill="#888888" font-size="14">GLE.PA (SocGen)</text>
+    <text x="410" y="210" fill="#ffffff" font-size="22" font-weight="bold">€64,37</text>
+    <text x="410" y="230" fill="#888888" font-size="12">Fwd P/E 6,9</text>
+    <text x="410" y="245" fill="#888888" font-size="12">Første fr. bank hl</text>
+    
+    <text x="20" y="310" fill="#ffffff" font-size="16">ROCK-B tilføjet ingen-re-entry-listen</text>
+    <text x="20" y="335" fill="#888888" font-size="14">København: NOVO-B, RBREW (kun 2 efter exit)</text>
+    <text x="20" y="360" fill="#888888" font-size="14">Chips (MU, AMD, SMH): Stadig faldende knive</text>
+    <text x="20" y="385" fill="#666666" font-size="12">Lukke 27. november 2026 · Yahoo Finance</text>
+  </g>
+</svg>

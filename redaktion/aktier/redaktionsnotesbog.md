@@ -472,52 +472,93 @@ python3 production/load_env.py aktier   # når .env.aktier oprettes
 
 **Koncentrationsadvarsel bekræftet:** IT-services/software/payments (ACN, CAP, WKL, ADBE, INTU, PYPL, FISV) var ugens slæb.
 
-## Nr. 15 — kandidater / opfølgning
+## Nr. 15 — udgivet (2026-11-30)
 
-**(2026-11-24)** US consumer confidence.
+**Tema:** Rockwool skærer i prognosen — vi sælger efter vores egen regel, mens markedet har sin bedste uge siden april 2025  
+**Editor-led:** Alle artikler skrevet af chefredaktionen uden byline. Ingen OpenRouter-kald (`.env.aktier` endnu ikke oprettet). `productionCostUSD: 0`.
 
-**(2026-11-25)** **Rockwool Q3** (vores — relevant for SGO overlap).
+**ROCK-B.CO INVALIDERET (nr. 4):**
+- Q3 rapporteret 25. nov: omsætning +2,4 % lok. valutaer, EBIT-margin 11,2 %.
+- **Outlook 2026 skåret:** omsætningsvækst ~5 % (fra 5–7 %), **EBIT-margin ~12 % (fra 13–14 %)**.
+- Årsag (CEO-citat): "Significantly higher than expected energy prices put pressure on margins in the quarter."
+- Aktie −15,6 % til DKK 178,00 (25. nov), uge −14,3 %.
+- **Nr. 3-regel (LULU): guide-down = invalideret.**
+- **Exit: DKK 178,00** (rapport-dag-lukke). Tab: **−6,5 %** vs vores DKK 190,40.
+- Prisniveauet DKK 165,96 holdt (174,10 er 4,9 % over) — tesen holdt ikke.
 
-**(2026-11-25)** **Prosus H1** (følger).
+**INGEN NYE KANDIDATER** — samme disciplin som nr. 9 og nr. 14.
 
-**(2026-11-25)** US PCE/personal income, durable goods, Fed Beige Book.
+**Markedet (uge 23–27 nov, holiday-shortened):**
+- S&P 500 +5,60 % til 7.297,49 — bedste uge siden april 2025.
+- Nasdaq +6,68 % til 24.129,50, Dow +5,46 % til 50.774,94.
+- Mandag 23. nov: S&P +4,7 %, Nasdaq +4,8 % (Jensen Huang reinstalled som Nvidia-CEO).
+- STOXX 600 +2,91 % til 643,85, OMXC25 +2,82 %, OMXS30 +3,86 %.
+- VIX 23,81, 10y yield ~4,85 %.
 
-**(2026-11-26–27)** US Thanksgiving (lukket/tidlig lukketid).
+**TALLET: +31,5 % — NVDA mandag 23. nov:**
+- $125,53 (20. nov bund) → $165,05 (23. nov) = **+31,5 %**.
+- Uge +19,9 % til $150,49. Stadig −38 % fra 52w top $243,37.
+- Jensen Huang genindført som CEO med øjeblikkelig virkning.
+- SEC-granskning, bestyrelsesundersøgelse og forsinket indberetning fortsætter.
+- **Betingelse opdateret:** permanent CEO opfyldt, men ingen højere lav endnu (3 lavere lukker fulgte mandag).
 
-**(Tidl. december)** Nvidia's Huang og general counsel for Kongressen (dato ikke bekræftet).
+**SGO og FISV langt fra exit:**
+- SGO.PA €74,54, **+6,5 % over exit** €70,00 (−1,0 % vs pub). ROCK-B overlap væk.
+- FISV $61,49, **+12,8 % over exit** $54,50 (−2,2 % vs pub).
+- INTU $271,94, +6,6 % over niveau $255,00.
+- Alle 11 resterende prisniveauer holdt.
+
+**Scorecard (lukkekurs 27. nov):**
+- Alle 36 kandidater (nr. 1–13): **+4,8 %**, **22 af 36 i plus** (nr. 14: +0,3 %, 19/36).
+- Exited (12 inkl. ROCK-B): −6,1 % vs publikation, 4 i plus.
+- **25 aktive (start af ugen): +9,5 %** siden publikation, **18 af 25 i plus**.
+- Uge: **+4,4 %**, **24 af 25 i plus** (kun ROCK-B faldt) vs SPY +5,6 %, EUNL +3,7 %.
+- **24 aktive efter exit: +10,3 %** siden publikation, **18 af 24 i plus**.
+
+**Bedste aktive:** WKL.AS +33,8 %, SAN.PA +31,9 %, PHIA.AS +25,6 %, LOW +24,9 %, ACN +21,6 %, RBREW +19,5 %.  
+**Værste aktive:** YAR.OL −13,6 %, ADBE −5,7 %, NOVO-B −5,0 %, FISV −2,2 %, INTU −1,4 %.  
+**Ugens bevægere:** SAN.PA +15,0 %, PYPL +11,0 %, FISV +10,0 %, ACN +9,3 %, BALD-B +8,1 %; ROCK-B −14,3 %, YAR.OL +0,5 %, INTU +0,6 %.
+
+**Porteføljen efter nr. 15:** **24 aktive** (25 − ROCK-B exit).
+
+**København efter exit:** NOVO-B (−5,0 % vs pub), RBREW (+19,5 % vs pub) — kun to tilbage.
+
+## Nr. 16 — kandidater / opfølgning
+
+**(Tidl. december)** Huang's kongreshøring (ubekræftet dato).
+
+**(TBD)** Nvidias forsinkede kvartalsindberetning.
 
 **(2026-12-09)** Adobe Q4.
 
-**(Mid-december)** Fed-møde (renteforhøjelse priset).
+**(Mid-december)** Fed-møde (renteforhøjelse næsten fuldt prissat).
+
+**(December)** Fransk 2027-budget endelig afstemning — Vinci.
 
 **(2026-12-17)** General Mills Q2 (følger), ACN Q1 FY27.
 
 **(2026-12-18)** CCL Q4 (estimat, ubekræftet).
 
-**TBD** Fiserv Q4, Saint-Gobain FY (datoer ikke bekræftet).
+**(TBD)** Fiserv Q4, Saint-Gobain FY.
 
 **Følger (ikke feature endnu):**
-- **NVDA** — følgeliste, betingelse: højere lukkebund > $125,53 + permanent CEO + klarhed om SEC. $125,53 (20. nov, ny lukkebund). Fwd P/E 7,6.
-- **DG.PA** (Vinci) — €111,00 (−3,9 % uge vs CAC −5,3 %), trailing P/E 12,3, fwd 11,2, yield 4,5 %. Stadig 5,1 % over 1. okt lav €105,60. Næste i rækken, men SGO først.
-- **GIS** (General Mills) — $35,74 (+4,1 % i crash-ugen), fwd P/E 11,4, yield 6,8 %. Negativ trailing GAAP EPS. FY guide skåret. Piper Sandler advarede om dividend-cut-risiko. **Rapport 17. dec.** Betingelse: udbytte fastholdt + guide holdt.
-- **PRX.AS** (Prosus) — €30,19 (−15,4 % uge, ny 52w lav). **Rapporterer 25. nov.**
-- **BOL.ST** (Boliden) — SEK 446,50 (−3,2 % uge).
-
-**Fjernet fra følgelisten:**
-- **GOOGL** — brød $273,50-betingelsen (lukke $272,66 den 19. nov, $265,29 den 20. nov).
-- **COF** — brød ~$193-basen ($178,66 den 20. nov).
+- **NVDA** — følgeliste, betingelse: højere lukkebund > $125,53 + klarhed om SEC. Permanent CEO opfyldt. $150,49 (27. nov). Fwd P/E 9,1.
+- **DG.PA** (Vinci) — €115,40 (+4,0 % uge), trailing P/E 12,8, fwd 11,7, yield 4,4 %. Højere lav bekræftet (3. nov €108,80 > 1. okt €105,60). Venter på endeligt fransk budget.
+- **GIS** (General Mills) — $35,85, fwd P/E 11,4, yield 6,8 %. **Rapport 17. dec.** Betingelse: udbytte fastholdt + guide holdt.
+- **PRX.AS** (Prosus) — €31,33. H1 rapporteret 25. nov: resultat −7,1 %, EBITDA miss. Ny 1-års bund €29,27 (25. nov). Betingelse: højere lav > €29,27.
+- **BOL.ST** (Boliden) — SEK 479,20 (+7,3 % uge), trailing P/E 9,2. Ingen højere lav endnu.
+- **LKQ** — $19,86, −46,5 % fra 52w top, fwd P/E 8,5, P/B 0,80, yield 6,0 %. 20. nov lav $18,51 > 27. okt lav $17,10 (højere lav). Kun tal, ikke analyseret.
+- **GLE.PA** (Société Générale) — €64,37, fwd P/E 6,9, P/B 0,63. 25. nov lav €61,33 > 23. okt lav €59,66 (første højere lav for en fransk bank). Kun tal, ikke analyseret.
 
 **Afviste:**
-- **STLA/STLAP.PA** (Stellantis) — $3,34 laveste lukke i 1-års fil, fælde.
-- **FIS** — $25,83 laveste lukke i 1-års fil, stadig faldende kniv.
-- **AMD/MU/AVGO/SMH** — chip-kompleks, faldende knive, ingen bund.
-- **ORCL** — $101,19 (−59,6 % fra top), laveste lukke i 1-års fil.
+- **Chips (MU, AMD, SMH)** — stort bounce (+10 % SMH uge), men ingen højere lav. SMH stadig −34,5 % fra top.
+- **STLA** (Stellantis) — +16,5 % uge, stadig ingen højere lav, $3,89.
+- **FIS** — $28,21, stadig faldende kniv.
+- **ORCL** — $107,13.
 - **TAP** (Molson Coors) — RBREW overlap.
-- **T/telecom** — TMUS/DTE/TEL/CMCSA overlap.
-- **Franske banker** (BNP, GLE, ACA) — P/B 0,6–0,8, ingen højere lav.
-- **LULU/NKE/RI.PA/BKNG** — ingen re-entry (magasinregel).
+- **LULU/NKE/RI.PA/BKNG/ROCK-B** — ingen re-entry (magasinregel). **ROCK-B tilføjet.**
 
-**København:** OMXC25 −4,8 % — intet København-navn opfyldte højere-lav-kravet denne uge.
+**København:** OMXC25 +2,8 %. Efter ROCK-B exit: kun NOVO-B og RBREW. Intet København-navn opfyldte højere-lav-kravet denne uge.
 
 ## Log
 
@@ -536,3 +577,4 @@ python3 production/load_env.py aktier   # når .env.aktier oprettes
 - **2026-11-09:** Nr. 12 publiceret — *"Tvillingerne: Fiserv +26 %, FIS −25 % — vi ventede på regnskabet, og det betalte sig"*. Editor-led, ingen bylines, `productionCostUSD: 0`. **Ingen invalidationer.** **Én ny kandidat: FISV** (Fiserv, SATELLITE, $62,88, fwd P/E 7,9, Q3 beat, guide holdt, besparelser fordoblet, invalidation < $54,50). **FIS afvist** (−25,5 % uge, guide cut, CFO-exit, ny 52w lav). **BKNG steg efter exit:** $153,14 → $160,67 (+4,9 %) — reglen kostede os gevinsten, vi holder den. **Midtermschok:** torsdag 5. nov S&P −4,4 %, Nasdaq −5,5 %, værste dag siden apr 2025. SMH −11 % uge. Scorecard: 34 kandidater +5,8 % (24 i plus), 23 aktive +10,4 % (18 i plus), uge +3,2 % (19 i plus) vs SPY −2,7 %. **IT-services/software + PYPL overlap — FISV er SATELLITE.** Porteføljen nu **24 aktive** (23 + FISV).
 - **2026-11-16:** Nr. 13 publiceret — *"Nvidia mister sin chef og 13 % — vi køber mursten i stedet: Saint-Gobain"*. Editor-led, ingen bylines, `productionCostUSD: 0`. **Ingen invalidationer.** **Én ny kandidat: SGO.PA** (Saint-Gobain, SATELLITE, €75,30, fwd P/E 11,5, P/B 1,45, bekræftet højere bund, invalidation < €70,00). **Vi bøjede betingelsen** (pullback over ~€70 kom aldrig), siger det åbent. **NVDA −12,7 %** CEO Jensen Huang trådte tilbage — på følgelisten, ikke køb (ledelseskrisen, Q3 rapport 17. nov binær). **RBREW Q3 bestod** (+5,5 % uge, margin/FCF holder). Scorecard: 35 kandidater +7,0 % (24 i plus), 24 aktive +11,8 % (19 i plus), uge +1,8 % (21 i plus) vs SPY +2,6 %. **Indekset slog os** (rally var chips/energi). **ROCK-B overlap — SGO er SATELLITE.** Porteføljen nu **25 aktive** (24 + SGO).
 - **2026-11-23:** Nr. 14 publiceret — *"Værste uge siden april 2025: Nvidia −23 % trods rekordkvartal — vi køber intet"*. Editor-led, ingen bylines, `productionCostUSD: 0`. **Ingen invalidationer.** **INGEN NYE KANDIDATER** — samme disciplin som nr. 9. **NVDA Q3 rekord:** +103 % y/y, men −22,9 % uge til $125,53 (syvende ugefald, laveste lukke i 1-års fil), SEC-granskning. **INTU guide-cut:** −20,9 % uge, Mailchimp solgt, nyt prisniveau $255,00 tilføjet. **LOW Q3 bestod:** +1,8 % comps, guide hævet. **SGO 1,7 % over exit, FISV 2,5 % over exit** — overvågning. **GOOGL/COF fjernet** (brød niveauer). Scorecard: 36 kandidater +0,3 % (19 i plus), 25 aktive +4,9 % (16 i plus), uge −5,7 % (kun RBREW +0,4 %) vs SPY −8,6 %. **Vi slog indekset** (defensiv komposition). Porteføljen stadig **25 aktive** (ingen ændring).
+- **2026-11-30:** Nr. 15 publiceret — *"Rockwool skærer i prognosen — vi sælger efter vores egen regel, mens markedet har sin bedste uge siden april 2025"*. Editor-led, ingen bylines, `productionCostUSD: 0`. **ROCK-B.CO exit**: EBIT-margin-guide skåret til ~12 % (fra 13–14 %), aktie −15,6 % til DKK 178,00. Nr. 3-regel (LULU): guide-down = invalideret. Exit DKK 178,00, tab −6,5 % vs pub. Prisniveau holdt, tese holdt ikke. **INGEN NYE KANDIDATER** — samme disciplin som nr. 9 og nr. 14. **Markedet:** S&P +5,60 % (bedste uge siden apr 2025), Nasdaq +6,68 %, STOXX 600 +2,91 %. **Tallet:** NVDA +31,5 % mandag (Huang genindført som CEO), uge +19,9 % til $150,49. Stadig −38 % fra top; betingelse: CEO opfyldt, højere lav mangler. **SGO +6,5 % over exit, FISV +12,8 % over exit.** Scorecard: 36 kandidater +4,8 % (22 i plus), 24 aktive +10,3 % (18 i plus), uge +4,4 % (24/25 i plus) vs SPY +5,6 %. **Vi laggede indekset** (chip-led rally). **CPH:** kun NOVO-B og RBREW tilbage. Porteføljen nu **24 aktive** (25 − ROCK-B).
