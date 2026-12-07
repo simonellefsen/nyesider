@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 350">
+  <rect width="700" height="350" fill="#0D1B2A"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="20" y="30" fill="#ffffff" font-size="14" font-weight="bold">Indeks uge 30. nov − 4. dec 2026 (% ændring)</text>
+    
+    <!-- Zero line -->
+    <line x1="150" y1="175" x2="680" y2="175" stroke="#888888" stroke-width="1"/>
+    <text x="140" y="180" fill="#888888" font-size="10" text-anchor="end">0 %</text>
+    
+    <!-- Bars (centered at 175, positive goes up, negative goes down) -->
+    <!-- Scale: 50px per 1% -->
+    
+    <!-- S&P 500 -0.01% -->
+    <rect x="160" y="175" width="30" height="1" fill="#ff6666"/>
+    <text x="175" y="200" fill="#ffffff" font-size="9" text-anchor="middle">S&amp;P</text>
+    <text x="175" y="215" fill="#ff6666" font-size="9" text-anchor="middle">−0,01</text>
+    
+    <!-- Nasdaq +0.24% -->
+    <rect x="200" y="163" width="30" height="12" fill="#40826D"/>
+    <text x="215" y="200" fill="#ffffff" font-size="9" text-anchor="middle">NDQ</text>
+    <text x="215" y="215" fill="#40826D" font-size="9" text-anchor="middle">+0,24</text>
+    
+    <!-- Dow -0.03% -->
+    <rect x="240" y="175" width="30" height="2" fill="#ff6666"/>
+    <text x="255" y="200" fill="#ffffff" font-size="9" text-anchor="middle">DJI</text>
+    <text x="255" y="215" fill="#ff6666" font-size="9" text-anchor="middle">−0,03</text>
+    
+    <!-- NDX +0.63% -->
+    <rect x="280" y="143" width="30" height="32" fill="#40826D"/>
+    <text x="295" y="200" fill="#ffffff" font-size="9" text-anchor="middle">NDX</text>
+    <text x="295" y="215" fill="#40826D" font-size="9" text-anchor="middle">+0,63</text>
+    
+    <!-- STOXX 600 +1.98% -->
+    <rect x="330" y="76" width="30" height="99" fill="#40826D"/>
+    <text x="345" y="200" fill="#ffffff" font-size="9" text-anchor="middle">STOXX</text>
+    <text x="345" y="215" fill="#40826D" font-size="9" text-anchor="middle">+1,98</text>
+    
+    <!-- Euro Stoxx 50 +1.84% -->
+    <rect x="370" y="83" width="30" height="92" fill="#40826D"/>
+    <text x="385" y="200" fill="#ffffff" font-size="9" text-anchor="middle">SX5E</text>
+    <text x="385" y="215" fill="#40826D" font-size="9" text-anchor="middle">+1,84</text>
+    
+    <!-- DAX +1.87% -->
+    <rect x="410" y="81" width="30" height="94" fill="#40826D"/>
+    <text x="425" y="200" fill="#ffffff" font-size="9" text-anchor="middle">DAX</text>
+    <text x="425" y="215" fill="#40826D" font-size="9" text-anchor="middle">+1,87</text>
+    
+    <!-- CAC 40 +2.35% -->
+    <rect x="450" y="57" width="30" height="118" fill="#40826D"/>
+    <text x="465" y="200" fill="#ffffff" font-size="9" text-anchor="middle">CAC</text>
+    <text x="465" y="215" fill="#40826D" font-size="9" text-anchor="middle">+2,35</text>
+    
+    <!-- OMXC25 +3.59% -->
+    <rect x="500" y="0" width="30" height="175" fill="#C9A227"/>
+    <text x="515" y="200" fill="#ffffff" font-size="9" text-anchor="middle">OMX</text>
+    <text x="515" y="215" fill="#C9A227" font-size="9" text-anchor="middle">+3,59</text>
+    
+    <!-- OMXS30 +1.87% -->
+    <rect x="540" y="81" width="30" height="94" fill="#40826D"/>
+    <text x="555" y="200" fill="#ffffff" font-size="9" text-anchor="middle">OMX30</text>
+    <text x="555" y="215" fill="#40826D" font-size="9" text-anchor="middle">+1,87</text>
+    
+    <!-- OBX +2.66% -->
+    <rect x="580" y="42" width="30" height="133" fill="#40826D"/>
+    <text x="595" y="200" fill="#ffffff" font-size="9" text-anchor="middle">OBX</text>
+    <text x="595" y="215" fill="#40826D" font-size="9" text-anchor="middle">+2,66</text>
+    
+    <!-- SMH +0.17% -->
+    <rect x="630" y="166" width="30" height="9" fill="#40826D"/>
+    <text x="645" y="200" fill="#ffffff" font-size="9" text-anchor="middle">SMH</text>
+    <text x="645" y="215" fill="#40826D" font-size="9" text-anchor="middle">+0,2</text>
+    
+    <!-- Legend -->
+    <rect x="20" y="260" width="660" height="70" fill="#1a2a3a" rx="4"/>
+    <text x="30" y="285" fill="#C9A227" font-size="12" font-weight="bold">UGENS HISTORIE:</text>
+    <text x="30" y="305" fill="#ffffff" font-size="11">USA flad (S&amp;P −0,01 %), men fredag: S&amp;P −1,47 %, Nasdaq −2,37 % (AI-udsalg)</text>
+    <text x="30" y="320" fill="#888888" font-size="10">Europa steg: STOXX +1,98 %, OMXC25 +3,59 % (uberørt af fredagens AI-handel)</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300">
+  <rect width="600" height="300" fill="#0D1B2A"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="20" y="30" fill="#C9A227" font-size="14" font-weight="bold">TALLET · −7,8 % · NVIDIA FREDAG</text>
+    
+    <rect x="20" y="50" width="130" height="100" fill="#1a2a3a" rx="8"/>
+    <text x="85" y="80" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="bold">Fredag</text>
+    <text x="85" y="110" fill="#ff6666" font-size="24" text-anchor="middle" font-weight="bold">−7,8 %</text>
+    <text x="85" y="135" fill="#888888" font-size="11" text-anchor="middle">$138,81</text>
+    
+    <rect x="160" y="50" width="130" height="100" fill="#1a2a3a" rx="8"/>
+    <text x="225" y="80" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="bold">Fra 52w top</text>
+    <text x="225" y="110" fill="#ff6666" font-size="24" text-anchor="middle" font-weight="bold">−43 %</text>
+    <text x="225" y="135" fill="#888888" font-size="11" text-anchor="middle">top $243,37</text>
+    
+    <rect x="300" y="50" width="130" height="100" fill="#1a2a3a" rx="8"/>
+    <text x="365" y="80" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="bold">Over bund</text>
+    <text x="365" y="110" fill="#40826D" font-size="24" text-anchor="middle" font-weight="bold">+10,6 %</text>
+    <text x="365" y="135" fill="#888888" font-size="11" text-anchor="middle">$125,53 (20. nov)</text>
+    
+    <rect x="440" y="50" width="140" height="100" fill="#1a2a3a" rx="8"/>
+    <text x="510" y="80" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="bold">Status</text>
+    <text x="510" y="110" fill="#C9A227" font-size="18" text-anchor="middle" font-weight="bold">FØLGER</text>
+    <text x="510" y="135" fill="#888888" font-size="11" text-anchor="middle">kontrolsvigt erkendt</text>
+    
+    <rect x="20" y="170" width="560" height="110" fill="#1a2a3a" rx="8"/>
+    <text x="300" y="200" fill="#C9A227" font-size="14" text-anchor="middle" font-weight="bold">HVAD SKETE DER?</text>
+    <text x="300" y="230" fill="#ffffff" font-size="12" text-anchor="middle">Form 12b-25: 10-Q udskudt · "material weaknesses" i intern kontrol</text>
+    <text x="300" y="255" fill="#888888" font-size="11" text-anchor="middle">"senior management failed to set an appropriate tone at the top"</text>
+  </g>
+</svg>
