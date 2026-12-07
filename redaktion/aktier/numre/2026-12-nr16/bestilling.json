@@ -1,0 +1,229 @@
+{
+  "magazine": "aktier",
+  "issue": "2026-12-nr16",
+  "issueTheme": "Nvidia udskyder regnskabet og AI-handlen knækker — Fiserv rammer vores exit, og vi køber Société Générale til 0,66 × bogført værdi",
+  "budget": {
+    "articles": 8,
+    "wordsPerArticle": [300, 1150],
+    "targetPages": 11,
+    "note": "Én exit: FISV (prisniveau, single-close). Én ny kandidat: GLE.PA (Société Générale, SATELLITE). 24 aktive efter dette nummer. AI-handel knækkede fredag. Fed og Adobe onsdag 9. dec."
+  },
+  "opgaver": [
+    {
+      "slug": "leder",
+      "order": 1,
+      "section": "Leder",
+      "brief": {
+        "angle": "S&P −0,01 % uge (fredag −1,47 %). NVDA −7,8 % (10-Q udskudt, kontrolsvigt). FISV exit. GLE.PA ind (P/B 0,66). 24 aktive.",
+        "words": [300, 400],
+        "mustCite": 4,
+        "format": "leder"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 350,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-07",
+        "citations": 4,
+        "editorNote": "Editor-led. AP, Reuters/Investing.com, Investing.com Guggenheim, Société Générale citeret."
+      }
+    },
+    {
+      "slug": "markedet",
+      "order": 2,
+      "section": "Markedet",
+      "brief": {
+        "angle": "S&P −0,01 % uge til 7.297; fredag −1,47 %. NVDA −7,8 %, Oracle −9,4 %, SMH −6,1 %. STOXX +1,98 %. VIX 21,67. Fed 9. dec ~94 %. Payrolls −6.000.",
+        "words": [540, 620],
+        "mustCite": 7,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 580,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-07",
+        "citations": 7,
+        "editorNote": "Editor-led. AP, Reuters/Investing.com (2×), Semafor, T. Rowe Price, CNBC, Morningstar, Dow Jones/Morningstar citeret."
+      }
+    },
+    {
+      "slug": "tallet",
+      "order": 3,
+      "section": "Tallet",
+      "brief": {
+        "angle": "NVDA −7,8 % fredag ($150,57→$138,81). 10-Q udskudt. Form 12b-25: 'material weaknesses'. −43 % fra top. Følger, ikke køb. Betingelse strammet.",
+        "words": [540, 620],
+        "mustCite": 5,
+        "format": "tallet"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 580,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-07",
+        "citations": 5,
+        "editorNote": "Editor-led. Yahoo Finance, CNBC, Semafor, Nvidia SEC Filing, Reuters/Investing.com citeret."
+      }
+    },
+    {
+      "slug": "kandidaten",
+      "order": 4,
+      "section": "Kandidaten",
+      "brief": {
+        "angle": "GLE.PA €67,85 (+5,4 % uge). Højere lav bekræftet. Fwd P/E 7,3, P/B 0,66. Q3 rekord €1,9 mia. (+24 %). Invalidation < €59,60. SATELLITE.",
+        "words": [680, 760],
+        "mustCite": 3,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 720,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-07",
+        "citations": 3,
+        "editorNote": "Editor-led. Société Générale Q3 release, Ideal-Investisseur, KPMG citeret."
+      }
+    },
+    {
+      "slug": "portefoeljen",
+      "order": 5,
+      "section": "Porteføljen",
+      "brief": {
+        "angle": "FISV exit $54,01 < $54,50 (5 røde dage, −12,2 % uge). Tab −14,1 %. 23 aktive +12,0 %. Uge +0,4 %, 15/24 i plus. YAR/INTU/SGO tæt på niveau. Per-issue performance.",
+        "words": [1050, 1200],
+        "mustCite": 10,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 1150,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-07",
+        "citations": 10,
+        "editorNote": "Editor-led. Trefis, Investing.com (2×), Motley Fool, Zacks/Yahoo, Business Wire, Accenture, AktienCheck (3×), Longbridge citeret."
+      }
+    },
+    {
+      "slug": "etferne",
+      "order": 6,
+      "section": "ETF'erne",
+      "brief": {
+        "angle": "SPY $728, −6,8 % fra top, P/E 22,1. QQQ −14,2 %. SMH −34,4 %. Ingen anbefaling: QQQ/SMH fredagens fald = ingen højere lav.",
+        "words": [300, 400],
+        "mustCite": 0,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 350,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-07",
+        "citations": 0,
+        "editorNote": "Editor-led. Alle tal fra Yahoo Finance."
+      }
+    },
+    {
+      "slug": "folgelisten",
+      "order": 7,
+      "section": "Rygtebørsen",
+      "brief": {
+        "angle": "NVDA: 10-Q + pullback > $125,53 + ingen fund. DG.PA: budget 9. dec. PRX: for ung. GIS: 17. dec. BOL: ingen base. LKQ: guide-down afvist. No-re-entry + FISV.",
+        "words": [480, 560],
+        "mustCite": 3,
+        "format": "rygteboersen"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 520,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-07",
+        "citations": 3,
+        "editorNote": "Editor-led. Le Figaro/AFP, General Mills, LKQ citeret."
+      }
+    },
+    {
+      "slug": "bagsnit",
+      "order": 8,
+      "section": "Bagsnit",
+      "brief": {
+        "angle": "Selvkritik: FISV 12,8 % over exit i nr. 15 → 5 dage → ude ved −14,1 %. Vi holder single-close-reglen. NVDA: missede +31,5 %, men −7,8 % viser prisen ikke uendelig. Kalender. Disclaimer.",
+        "words": [360, 440],
+        "mustCite": 0,
+        "format": "bagsnit"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 400,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-07",
+        "citations": 0,
+        "editorNote": "Editor-led. Disclaimer + selvkritik, ingen fodnoter påkrævet."
+      }
+    }
+  ]
+}
