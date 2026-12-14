@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280">
+  <rect width="500" height="280" fill="#f8f9fa"/>
+  <text x="250" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">ADBE — 1 år (dec 2025 – dec 2026)</text>
+  <line x1="60" y1="50" x2="60" y2="220" stroke="#cccccc" stroke-width="1"/>
+  <line x1="60" y1="220" x2="460" y2="220" stroke="#cccccc" stroke-width="1"/>
+  <line x1="60" y1="80" x2="460" y2="80" stroke="#eeeeee" stroke-width="1" stroke-dasharray="4"/>
+  <line x1="60" y1="135" x2="460" y2="135" stroke="#eeeeee" stroke-width="1" stroke-dasharray="4"/>
+  <line x1="60" y1="175" x2="460" y2="175" stroke="#eeeeee" stroke-width="1" stroke-dasharray="4"/>
+  <text x="55" y="55" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#666666">$360</text>
+  <text x="55" y="85" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#666666">$320</text>
+  <text x="55" y="140" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#666666">$260</text>
+  <text x="55" y="180" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#666666">$220</text>
+  <text x="55" y="225" text-anchor="end" font-family="Arial, sans-serif" font-size="10" fill="#666666">$190</text>
+  <polyline points="80,80 100,75 120,65 140,55 160,50 180,55 200,70 220,85 240,100 260,110 280,130 300,135 320,150 340,160 360,155 380,165 400,175 420,185 440,180" fill="none" stroke="#C9A227" stroke-width="2"/>
+  <line x1="140" y1="50" x2="140" y2="55" stroke="#ff4444" stroke-width="2"/>
+  <text x="140" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#ff4444">52w høj $359,67</text>
+  <line x1="300" y1="135" x2="300" y2="220" stroke="#40826D" stroke-width="1" stroke-dasharray="3"/>
+  <text x="300" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#40826D">Vores køb $248,92</text>
+  <circle cx="440" cy="180" r="5" fill="#ff4444"/>
+  <text x="440" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#ff4444">Exit $207,89</text>
+  <text x="250" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666666">Kilde: Yahoo Finance. Guide-down 9. dec → exit 11. dec.</text>
+</svg>
