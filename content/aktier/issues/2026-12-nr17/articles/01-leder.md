@@ -14,7 +14,7 @@ imageSource: "https://nyesider.vercel.app/aktier"
 
 **Ingen nye kandidater.** Efter screening: navne der er faldet mest har ingen bekræftet bund; navne med bund er enten allerede i porteføljen eller rapporterer inden for dage (ACN 17. dec, CCL 18. dec). Et ærligt "ingen nye køb" er systemet der virker, ikke en mangel — samme disciplin som nr. 9 og nr. 14.
 
-**23 aktive efter nr. 17:** 24 − ADBE. Gennemsnit +8,1 % siden publikation, 17 af 23 i plus. Ugen var hård: −5,1 % for porteføljen (22 af 23 i minus), men vi slog S&P (−3,2 %) denne uge — komposition, ikke dygtighed. NVDA's 10-Q blev indgivet med erkendte kontrolsvagheder; vi venter stadig på bekræftet højere lav.
+**23 aktive efter nr. 17:** 24 − ADBE. Gennemsnit +8,1 % siden publikation, 17 af 23 i plus. Ugen var hård: −5,1 % for porteføljen (22 af 23 i minus), mod S&P −3,2 %. NVDA's 10-Q blev indgivet med erkendte kontrolsvagheder; vi venter stadig på bekræftet højere lav.
 
 God læselyst — og husk: dette er ikke personlig investeringsrådgivning.
 

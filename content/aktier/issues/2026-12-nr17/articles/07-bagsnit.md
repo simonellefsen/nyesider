@@ -1,6 +1,6 @@
 ---
 title: "Disclaimer, selvkritik og næste nummer"
-standfirst: "Adobe: guide-down efter beat — vi sælger på reglen, som vi altid har sagt. LULU-reglen har kostet os RI.PA (+12 % fra exit), men reddet os fra VOLCAR (−43 %) og nu ADBE. Ingen nye køb i tre af syv decembernumre er systemet der virker. Nr. 18-kalender og disclaimeren."
+standfirst: "Adobe: guide-down efter beat — vi sælger på reglen, som vi altid har sagt. LULU-reglen har kostet os RI.PA (+12 % fra exit), men reddet os fra VOLCAR (−43 %) og nu ADBE. Ingen nye køb i begge decembernumre (nr. 16 og nr. 17) er systemet der virker. Nr. 18-kalender og disclaimeren."
 section: Bagsnit
 order: 7
 image: ../images/aktier_rygter.svg
@@ -29,12 +29,12 @@ imageSource: "https://nyesider.vercel.app/aktier"
 
 | Aktie | Exit-grund | Tab ved exit | Nuværende vs exit |
 |---|---|---|---|
-| LULU | Guide-down | −17 % | −4 % |
+| LULU | Guide-down | −17 % | — |
 | RI.PA | Prisniveau | −8 % | **+12 %** (misset) |
-| ROCK-B | Guide-down | −6,5 % | −8 % |
+| ROCK-B | Guide-down | −6,5 % | — |
 | ADBE | Guide-down | −16,5 % | 0 % (exit i dag) |
 
-**Konklusion:** Reglen har kostet os RI.PA-rebound (+12 %). Men den reddede os fra VOLCAR (−43 % fra entry) og ROCK-B (−8 % yderligere). Adobe — for tidligt at sige.
+**Konklusion:** Reglen har kostet os RI.PA-rebound (+12 %). Men den reddede os fra VOLCAR (−43 % fra entry). Adobe — for tidligt at sige.
 
 ## Nr. 17 scorecard
 

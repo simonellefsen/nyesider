@@ -1,5 +1,5 @@
 ---
-title: "Markedet: Fed hæver til 4,25 %, CPI på 3,7 %, S&P −3,2 % — værste uge i december siden 1980"
+title: "Markedet: Fed hæver til 4,25 %, CPI på 3,7 %, S&P −3,2 % på ugen"
 standfirst: "S&P 500 −3,2 % på ugen til 7.066,17. Fed hævede 25 bp onsdag og signalerede to forhøjelser mere i 2027. CPI torsdag: 3,7 % (uændret). Fredag +0,3 % på tech-rebound, men ugens tab blev ikke hentet. STOXX 600 −1,8 %. VIX 23,25."
 section: Markedet
 order: 2
@@ -10,7 +10,7 @@ figures:
   - ../images/figur-markedet-uge.svg
 ---
 
-## USA: Værste december-start siden 1980
+## USA: S&P −3,2 % på ugen
 
 | Indeks | Lukke 11. dec | Uge | Fredag |
 |---|---|---|---|
