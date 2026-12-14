@@ -1,6 +1,6 @@
 ---
 title: "Disclaimer, selvkritik og næste nummer"
-standfirst: "Adobe: guide-down efter beat — vi sælger på reglen, som vi altid har sagt. LULU-reglen har kostet os RI.PA (+12 % fra exit), men reddet os fra VOLCAR (−43 %) og nu ADBE. Ingen nye køb i begge decembernumre (nr. 16 og nr. 17) er systemet der virker. Nr. 18-kalender og disclaimeren."
+standfirst: "Adobe: guide-down efter beat — vi sælger på reglen, som vi altid har sagt. LULU-reglen har kostet os RI.PA (+12 % fra exit), men reddet os fra VOLCAR (−43 %) og nu ADBE. Ingen nye køb i nr. 17 — kun én satellit (GLE.PA) i nr. 16 — er systemet der virker. Nr. 18-kalender og disclaimeren."
 section: Bagsnit
 order: 7
 image: ../images/aktier_rygter.svg
