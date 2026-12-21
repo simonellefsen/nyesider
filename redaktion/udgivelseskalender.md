@@ -49,6 +49,7 @@ Håndhæves som **ERROR** i `production/check_issue.py` (og dermed i `npm run pr
 | 2026-11-30 | aktier/2026-11-nr15 (nr. 15) |
 | 2026-12-07 | aktier/2026-12-nr16 (nr. 16) |
 | 2026-12-14 | aktier/2026-12-nr17 (nr. 17) |
+| 2026-12-21 | aktier/2026-12-nr18 (nr. 18) |
 
 ## Efter magasin
 
@@ -73,6 +74,7 @@ Håndhæves som **ERROR** i `production/check_issue.py` (og dermed i `npm run pr
 | 15 | `2026-11-nr15` | 2026-11-30 | published | Rockwool skærer i prognosen — vi sælger efter vores egen regel, mens markedet har sin bedste uge siden april 2025 |
 | 16 | `2026-12-nr16` | 2026-12-07 | published | Nvidia udskyder regnskabet og AI-handlen knækker — Fiserv rammer vores exit, og vi køber Société Générale til 0,66 × bogført værdi |
 | 17 | `2026-12-nr17` | 2026-12-14 | published | Fed hæver renten, Adobe skærer i guiden — vi sælger på reglen og køber intet |
+| 18 | `2026-12-nr18` | 2026-12-21 | published | Centralbankerne hæver i december — vi tilføjer FLSmidth og Prosus mens alle 23 holder |
 
 ### dosis
 

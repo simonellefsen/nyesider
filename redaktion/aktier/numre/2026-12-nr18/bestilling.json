@@ -1,0 +1,256 @@
+{
+  "magazine": "aktier",
+  "issue": "2026-12-nr18",
+  "issueTheme": "Centralbankerne hæver i december — vi tilføjer FLSmidth og Prosus mens alle 23 holder",
+  "budget": {
+    "articles": 9,
+    "wordsPerArticle": [300, 1000],
+    "targetPages": 12,
+    "note": "Ingen exits. To nye SATELLITE-kandidater: FLS.CO (DKK 478,80) og PRX.AS (€32,63). 25 aktive efter dette nummer. ECB +25 bp til 2,75 %, BoJ +25 bp til 1,50 % (31-års høj). S&P 500 korrektion til rally (+5,92 % på 3 dage). SGO.PA overlevede med 8 cent. ACN Q1 FY27 og CCL Q4 FY26 bestod."
+  },
+  "opgaver": [
+    {
+      "slug": "leder",
+      "order": 1,
+      "section": "Leder",
+      "brief": {
+        "angle": "S&P +3,33 % uge efter korrektion (−12,1 %). ECB 2,75 %, BoJ 1,50 %. Alle 23 holdt. 2 nye: FLS.CO + PRX.AS. 25 aktive.",
+        "words": [350, 420],
+        "mustCite": 5,
+        "format": "leder"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 380,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-21",
+        "citations": 5,
+        "editorNote": "Editor-led. Yahoo Finance, NBC News, ECB, BoJ citeret."
+      }
+    },
+    {
+      "slug": "markedet",
+      "order": 2,
+      "section": "Markedet",
+      "brief": {
+        "angle": "S&P +3,33 % uge til 7.301,33. Tirsdag korrektion −12,1 %. Lutnick NVDA-hop +11,75 %. ECB +25 bp, BoJ +25 bp. VIX −25 %. Brent +6,2 %.",
+        "words": [580, 660],
+        "mustCite": 7,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 620,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-21",
+        "citations": 7,
+        "editorNote": "Editor-led. Open Book Analytics, NBC News, ECB, BoJ, Norges Bank, Riksbanken, Reuters citeret."
+      }
+    },
+    {
+      "slug": "tallet",
+      "order": 3,
+      "section": "Tallet",
+      "brief": {
+        "angle": "2,75 % / 1,50 % — ECB deposit rate og BoJ policy rate. Risikofri rente nærmer sig 5 %. Værdi-disciplin holder.",
+        "words": [440, 520],
+        "mustCite": 1,
+        "format": "tallet"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 480,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-21",
+        "citations": 1,
+        "editorNote": "Editor-led. ECB citeret."
+      }
+    },
+    {
+      "slug": "flsmidth",
+      "order": 4,
+      "section": "Kandidaten",
+      "brief": {
+        "angle": "FLS.CO DKK 478,80 (−22,7 %). Højere lav bekræftet. Q3 ordreindgang +36 %, guide opjusteret. Invalidation < DKK 451,80. SATELLITE.",
+        "words": [640, 720],
+        "mustCite": 2,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 680,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-21",
+        "citations": 2,
+        "editorNote": "Editor-led. Yahoo Finance, Nasdaq Nordic citeret."
+      }
+    },
+    {
+      "slug": "prosus",
+      "order": 5,
+      "section": "Kandidaten",
+      "brief": {
+        "angle": "PRX.AS €32,63 (−41,9 %). 3-trins højere lav. H1 FY27 Adj. EPS +12 %, $5 mia. buyback. Invalidation < €29,27. SATELLITE.",
+        "words": [680, 760],
+        "mustCite": 1,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 720,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-21",
+        "citations": 1,
+        "editorNote": "Editor-led. Prosus citeret."
+      }
+    },
+    {
+      "slug": "portefoeljen",
+      "order": 6,
+      "section": "Porteføljen",
+      "brief": {
+        "angle": "0 invalidationer. SGO.PA €70,08 vs €70,00 (+8 cent). ACN Q1 + CCL Q4 bestod. 23 aktive +11,0 % snit. Uge +0,15 % vs SPY +3,13 %. 25 aktive efter FLS/PRX.",
+        "words": [920, 1040],
+        "mustCite": 4,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 980,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-21",
+        "citations": 4,
+        "editorNote": "Editor-led. Linklaters, Accenture, SEC API, NewsQuawk citeret."
+      }
+    },
+    {
+      "slug": "etferne",
+      "order": 7,
+      "section": "ETF'erne",
+      "brief": {
+        "angle": "SPY −6,9 % fra top, QQQ −11,1 %, SMH −30,0 %. Alle tre LL. Ingen anbefaling: bounce efter korrektion er ikke bekræftet bund.",
+        "words": [320, 380],
+        "mustCite": 0,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 350,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-21",
+        "citations": 0,
+        "editorNote": "Editor-led. Alle tal fra Yahoo Finance."
+      }
+    },
+    {
+      "slug": "folgelisten",
+      "order": 8,
+      "section": "Rygtebørsen",
+      "brief": {
+        "angle": "NVDA +10,7 % på Lutnick-hop. Ingen højere lav bekræftet. DG.PA guide-down (afvist). GIS ny 52w-bund (afvist). BOL.ST ingen base. HII/AAK.ST radaren. No-re-entry 7.",
+        "words": [540, 620],
+        "mustCite": 1,
+        "format": "rygteboersen"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 580,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-21",
+        "citations": 1,
+        "editorNote": "Editor-led. Vinci citeret."
+      }
+    },
+    {
+      "slug": "bagsnit",
+      "order": 9,
+      "section": "Bagsnit",
+      "brief": {
+        "angle": "Selvkritik: +0,15 % vs SPY +3,13 %. SGO.PA 8 cent. Julekalender. Kommende regnskaber. Disclaimer.",
+        "words": [380, 460],
+        "mustCite": 1,
+        "format": "bagsnit"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 420,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-21",
+        "citations": 1,
+        "editorNote": "Editor-led. Market Open citeret. Disclaimer + selvkritik."
+      }
+    }
+  ]
+}
