@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#0D1B2A"/>
+  <text x="200" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#C9A227" font-weight="bold">Porteføljen</text>
+  <text x="200" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#40826D" font-weight="bold">0 invalidationer</text>
+  <text x="200" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ffffff">Alle 23 aktive holdt!</text>
+  <text x="200" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#888888">SGO.PA: €70,08 vs €70,00 exit (+8 cent)</text>
+  <text x="200" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ffffff">+11,0 % snit · 19/23 i plus</text>
+  <text x="200" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666666">25 aktive efter FLS.CO og PRX.AS</text>
+</svg>

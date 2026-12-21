@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+  <style>
+    .title { font: bold 14px sans-serif; fill: #333; }
+    .axis-label { font: 10px sans-serif; fill: #666; }
+    .price-line { fill: none; stroke: #0D1B2A; stroke-width: 1.5; }
+    .high-marker { fill: #C9A227; }
+    .invalidation-line { stroke: #E53935; stroke-width: 1; stroke-dasharray: 4,2; }
+    .annotation { font: 9px sans-serif; fill: #333; }
+  </style>
+  <rect width="600" height="300" fill="#FAFAFA"/>
+  <text x="300" y="20" text-anchor="middle" class="title">FLS.CO − 1 år (lukke, DKK)</text>
+  
+  <text x="55" y="253" text-anchor="end" class="axis-label">DKK 430</text>
+  <line x1="60" y1="250" x2="580" y2="250" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="55" y="203" text-anchor="end" class="axis-label">DKK 480</text>
+  <line x1="60" y1="200" x2="580" y2="200" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="55" y="153" text-anchor="end" class="axis-label">DKK 530</text>
+  <line x1="60" y1="150" x2="580" y2="150" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="55" y="103" text-anchor="end" class="axis-label">DKK 580</text>
+  <line x1="60" y1="100" x2="580" y2="100" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="55" y="53" text-anchor="end" class="axis-label">DKK 630</text>
+  <line x1="60" y1="50" x2="580" y2="50" stroke="#E0E0E0" stroke-width="0.5"/>
+  
+  <text x="85" y="285" text-anchor="middle" class="axis-label">Jan 26</text>
+  <text x="145" y="285" text-anchor="middle" class="axis-label">Feb</text>
+  <text x="205" y="285" text-anchor="middle" class="axis-label">Mar</text>
+  <text x="265" y="285" text-anchor="middle" class="axis-label">Apr</text>
+  <text x="325" y="285" text-anchor="middle" class="axis-label">Maj</text>
+  <text x="385" y="285" text-anchor="middle" class="axis-label">Jun</text>
+  <text x="445" y="285" text-anchor="middle" class="axis-label">Sep</text>
+  <text x="505" y="285" text-anchor="middle" class="axis-label">Okt</text>
+  <text x="565" y="285" text-anchor="middle" class="axis-label">Dec</text>
+  
+  <path d="M 60 220 L 70 215 L 80 195 L 90 175 L 100 160 L 110 150 L 120 140 L 130 125 L 140 115 L 150 110 L 160 95 L 170 65 L 180 75 L 190 85 L 200 100 L 210 110 L 220 115 L 230 130 L 240 160 L 250 165 L 260 170 L 270 185 L 280 195 L 290 200 L 300 185 L 310 180 L 320 175 L 330 185 L 340 190 L 350 195 L 360 200 L 370 205 L 380 195 L 390 185 L 400 165 L 410 155 L 420 145 L 430 140 L 440 135 L 450 125 L 460 120 L 470 135 L 480 150 L 490 165 L 500 170 L 510 175 L 520 185 L 530 195 L 540 220 L 550 225 L 560 230 L 570 220 L 580 198" class="price-line"/>
+  
+  <circle cx="170" cy="65" r="5" class="high-marker"/>
+  <text x="170" y="55" text-anchor="middle" class="annotation">52w høj: DKK 619,50</text>
+  
+  <line x1="60" y1="225" x2="580" y2="225" class="invalidation-line"/>
+  <text x="575" y="220" text-anchor="end" class="annotation" fill="#E53935">Invalidation: DKK 451,80</text>
+  
+  <circle cx="540" cy="225" r="4" fill="#40826D"/>
+  <text x="540" y="240" text-anchor="middle" class="annotation" fill="#40826D">25. nov bund</text>
+  
+  <circle cx="580" cy="198" r="4" fill="#0D1B2A"/>
+  <text x="575" y="188" text-anchor="end" class="annotation">Lukke: DKK 478,80</text>
+</svg>

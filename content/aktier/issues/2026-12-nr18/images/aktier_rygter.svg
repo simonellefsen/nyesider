@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#0D1B2A"/>
+  <text x="200" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#C9A227" font-weight="bold">Følgelisten</text>
+  <text x="200" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#ffffff">NVDA +10,7 % på Lutnick-hop</text>
+  <text x="200" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#888888">Ingen højere lav endnu (bund $119,22)</text>
+  <text x="200" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ff4444">DG.PA: guide-down → afvist</text>
+  <text x="200" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#ff4444">GIS: ny 52w-bund → afvist</text>
+  <text x="200" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666666">No-re-entry: 7 navne</text>
+</svg>
