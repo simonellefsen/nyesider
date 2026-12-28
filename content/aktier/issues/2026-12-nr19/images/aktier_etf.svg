@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#0D1B2A"/>
+  <text x="200" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#C9A227" font-weight="bold">ETF'erne</text>
+  <text x="200" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#ffffff">SPY $740,23 (+1,77 %)</text>
+  <text x="200" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#ffffff">QQQ $680,84 (+0,43 %)</text>
+  <text x="200" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#ff6666">SMH $448,65 (−4,67 %)</text>
+  <text x="200" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ff9999" font-weight="bold">Stadig ingen anbefaling</text>
+  <text x="200" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#888888">SPY: ingen bekræftet højere lav</text>
+</svg>

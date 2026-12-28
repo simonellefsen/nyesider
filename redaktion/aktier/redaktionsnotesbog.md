@@ -639,31 +639,40 @@ python3 production/load_env.py aktier   # når .env.aktier oprettes
 - **2026-12-07:** Nr. 16 publiceret — *"Nvidia udskyder regnskabet og AI-handlen knækker — Fiserv rammer vores exit, og vi køber Société Générale til 0,66 × bogført værdi"*. Editor-led, ingen bylines, `productionCostUSD: 0`. **FISV exit**: $54,01 < $54,50 den 4. dec (single-close-regel), 5 røde dage, uge −12,2 %, tab −14,1 % vs pub. Nr. 15: 12,8 % over exit; 5 dage senere ude. Ingen selskabsnyhed. **Én ny kandidat: GLE.PA** (Société Générale, SATELLITE, €67,85, P/B 0,66, fwd P/E 7,3, Q3 rekord €1,9 mia., højere lav €61,33 > €59,66, invalidation < €59,60). Første bank i porteføljen. **NVDA −7,8 %** fredag (10-Q udskudt, Form 12b-25 "material weaknesses" i intern kontrol); betingelse strammet: 10-Q + pullback > $125,53 + ingen fund. **Markedet:** S&P −0,01 % uge, men fredag −1,47 % (AI-handel knækkede). STOXX 600 +1,98 %, OMXC25 +3,59 %. SMH −6,1 % fredag, Oracle −9,4 %. Fed 9. dec ~94 %. Scorecard: 36 kandidater +4,8 % (22 i plus), 23 aktive +12,0 % (19 i plus), uge +0,4 % (15/24 i plus) vs SPY −0,03 %, EUNL +1,9 %. **FISV tilføjet til no-re-entry-listen.** Porteføljen nu **24 aktive** (23 + GLE.PA).
 - **2026-12-14:** Nr. 17 publiceret — *"Fed hæver renten, Adobe skærer i guiden — vi sælger på reglen og køber intet"*. Editor-led, ingen bylines, `productionCostUSD: 0`. **ADBE exit**: FY27-outlook skuffede massivt (omsætning $27,90–28,10 mia. vs $29 mia. konsensus, ARR-vækst 3 % vs 8,2 %, Creativity flat). **Nr. 3-regel (LULU): guide-down = invalideret.** Exit $207,89, tab **−16,5 %** vs pub ($248,92). **INGEN NYE KANDIDATER** — samme disciplin som nr. 9 og nr. 14 (faldende navne har ingen bund, bundnavne har regnskab). **Markedet:** S&P −3,2 % til 7.066,17 , Fed +25 bp til 4,00–4,25 %, CPI 3,7 % (uændret), VIX 23,25. NVDA 10-Q indgivet 9. dec med material weaknesses, ingen restatements. **Scorecard:** 37 kandidater +2,3 % (20 i plus), 23 aktive +8,1 % (17 i plus), uge −5,1 % (1/23 i plus, kun BALD-B) vs SPY −3,2 %. **ADBE tilføjet til no-re-entry-listen.** Porteføljen nu **23 aktive** (24 − ADBE).
 - **2026-12-21:** Nr. 18 publiceret — *"Centralbankerne hæver i december — vi tilføjer FLSmidth og Prosus mens alle 23 holder"*. Editor-led, ingen bylines, `productionCostUSD: 0`. **INGEN INVALIDATIONER** — alle 23 aktive holdt! SGO.PA lukkede €70,08 torsdag (+€0,08 / +0,11 % over €70,00 exit) før opsving til €71,12 fredag. **ACN Q1 FY27 bestod** (omsætning $19,44 mia. +4 %, book-to-bill 1,1×, guide uændret). **CCL Q4 FY26 bestod** (rekord Q4-omsætning $6,46 mia., Adj. EPS $0,24 beat). **To nye SATELLITE-kandidater: FLS.CO** (FLSmidth, København, DKK 478,80, −22,7 % fra top, højere lav bekræftet, Q3 ordreindgang +36 %, guide opjusteret, invalidation < DKK 451,80) og **PRX.AS** (Prosus, Amsterdam, €32,63, −41,9 % fra top, 3-trins højere lav, Adj. EPS +12 %, $5 mia. buyback, invalidation < €29,27). **Markedet:** S&P 500 korrektion tirsdag 15. dec (6.893,46, −12,1 % fra top) → rally +5,92 % på 3 dage til 7.301,33 (+3,33 % uge). **Lutnick NVDA-hop:** torsdag +11,75 % efter "unlikely" Kina-kommentar, +$1,5 bio. Nasdaq 100. **Centralbanker:** ECB +25 bp til 2,75 % (deposit rate), BoJ +25 bp til 1,50 % (31-års høj). US 10Y 4,98 %, VIX −25 % til 17,39. **Scorecard:** 37 kandidater +2,4 % (22 i plus), 23 aktive +11,0 % (19 i plus), uge +0,15 % (14/23 i plus) vs SPY +3,13 %. **Vi laggede indekset** (AI-rebound). Porteføljen nu **25 aktive** (23 + FLS.CO + PRX.AS).
+- **2026-12-28:** Nr. 19 publiceret — *"Juleugen løfter næsten alt: 24 af 25 stiger, Oslo lukker på årets højeste — ingen nye kandidater"*. Editor-led, ingen bylines, `productionCostUSD: 0`. **INGEN INVALIDATIONER** — alle 25 aktive holdt! 24 af 25 steg (kun CCL −2,37 %). SGO.PA +3,57 % til €73,66, nu +5,2 % over exit €70,00. PRX.AS +6,13 % (ugens bedste). **INGEN NYE KANDIDATER** — samme disciplin som nr. 9, 14, 17; tynd juleuge, billige navne har ingen bund. **HPE ny på radaren** ($50,92, fwd P/E 8,5, betingelse: pullback over $41,45). **Markedet:** S&P 500 +1,78 % til 7.430,93, STOXX 600 +2,31 % til 658,61, OBX 2.065,97 (1-års højeste lukke). Chip-eksportlov vedtaget, handelsvåbenhvile forlænget. SMH −4,67 %. VIX 14,82. **Tallet:** OBX +29,3 % år til dato (1.597,87 → 2.065,97). **Scorecard:** 39 kandidater +4,8 % (26 i plus), 25 aktive +12,7 % (22 i plus), uge +2,41 % (24/25 i plus) vs SPY +1,77 %. **Vi slog indekset** (defensiv komposition + Europa-tilt). Porteføljen stadig **25 aktive** (ingen ændring).
 
-## Nr. 19 — kandidater / opfølgning
+## Nr. 20 — kandidater / opfølgning
 
-**Julekalender:**
-- **24. dec:** NYSE/Nasdaq kort dag (13:00 ET / 19:00 CET); Euronext Paris/Amsterdam kort dag (13:55 CET); København, Stockholm, Oslo, Xetra **lukket**.
-- **25. dec:** Alle børser **lukket**.
-- **26. dec (Boxing Day):** London **lukket**; alle andre åbne.
-- **28. dec (mandag):** Alle børser åbne.
+**Nytårskalender:**
+- **28. dec (mandag):** London **lukket** (UK Bank Holiday).
+- **30. dec:** Xetra kort dag (lukker 14:00).
+- **31. dec:** København, Stockholm, Oslo, Xetra **lukket**. Euronext Paris/Amsterdam kort dag (13:55 CET). NYSE/Nasdaq normal dag.
+- **1. jan:** Alle børser **lukket**.
 
 **Kommende regnskaber:**
-- **(2027-01-28)** CMCSA, SAN.PA, TMUS Q4.
-- **(2027-02-02)** PYPL Q4.
-- **(2027-02-03)** NOVO-B, TEL.OL årsregnskab.
-- **(2027-02-04)** GLE.PA FY2026.
+- **~26. jan:** UPS (estimeret dato).
+- **28. jan:** CMCSA, SAN.PA, TMUS Q4.
+- **2. feb:** PYPL Q4.
+- **3. feb:** NOVO-B, TEL.OL årsregnskab.
+- **4. feb:** GLE.PA FY2026.
 
-**SGO.PA i overvågning:** €71,12 lukke 18. dec, €70,00 exit — kun +1,6 % over. Tætteste niveau i porteføljen.
+**SGO.PA og FLS.CO i overvågning:**
+- SGO.PA €73,66, €70,00 exit — +5,2 % over. Buffer steg fra +1,6 % til +5,2 %.
+- FLS.CO DKK 489,00, DKK 451,80 exit — +8,2 % over.
 
 **Følger (ikke feature endnu):**
-- **NVDA** — $141,22 (18. dec). +10,7 % uge på Lutnick-hop. Lukkebund $119,22 (15. dec). Betingelse: højere lav bekræftet over $119,22.
-- **DG.PA** (Vinci) — €117,40 (18. dec). **Nedjusterede 2026 EBIT 18. dec** (€640 mio. franske skatter). **AFVIST** — guide-down.
-- **GIS** (General Mills) — $29,93 (18. dec). **Ny 52w-lukkebund.** **AFVIST** — faldende kniv.
-- **BOL.ST** (Boliden) — SEK 441,30 (18. dec). Ny intradag-lav SEK 428,10 (16. dec). Ingen base endnu.
-- **HII** (Huntington Ingalls) — $308,50 (18. dec). P/E 16,0, P/B 2,21. Ren højere-lav struktur. Følger.
-- **AAK.ST** (AAK AB) — SEK 188,20 (18. dec). P/E 13,7, P/B 2,30. RSI 70 overkøbt. Følger.
+- **NVDA** — $141,83 (24. dec). S&P nedgraderede til AA−, eksportlov på vej. Betingelse: højere lav bekræftet over $119,22 + klarhed om eksportlov.
+- **DG.PA** (Vinci) — €116,60 (24. dec). **AFVIST** — nedjusterede 2026-guiden 18. dec. Købte indiske motorvejskoncessioner 22. dec (€1,5 mia. EV).
+- **GIS** (General Mills) — $30,93 (24. dec). Ny CEO Dana McNabb 1. jan 2027. **AFVENTER** — faldende kniv med lille hop.
+- **BOL.ST** (Boliden) — SEK 449,10 (23. dec). 2027-guiden fra 8. dec udskyder kobber-lødig til 2028, SEK 800 mio. vedligeholdelsestræk. **AFVENTER** — ingen base endnu.
+- **HII** (Huntington Ingalls) — $322,18 (24. dec). Højere lav bekræftet. Fwd P/E 15,7, FCF-yield 2,6 %. **FØLGER** — ikke billig nok.
+- **AAK.ST** (AAK AB) — SEK 190,40 (23. dec). +12,7 % over 25. nov bund. Q3 driftsresultat −8 %. **FØLGER**.
+- **HPE** (Hewlett Packard Enterprise) — $50,92 (24. dec). Ny på radaren. Fwd P/E 8,5, højere lav $41,45 (14. dec). +112 % år til dato. **BETINGELSE:** pullback der holder over $41,45.
+
+**Fravalgt i screeningen:**
+- **FSLR** — sænkede salgsguiden 29. okt. Afvist.
+- **AKSO.OL** — omsætning ned NOK 53–55 mia. → NOK 35–40 mia. i 2027. Afvist.
 
 **No-re-entry (7 navne):** LULU, NKE, RI.PA, BKNG, ROCK-B, FISV, ADBE.
 
-**København:** OMXC25 −1,0 % uge. NOVO-B −4,8 % uge (−7,6 % vs pub), RBREW −4,4 % uge (+18,7 % vs pub). **FLS.CO tilføjet** som nr. 18's kandidat.
+**København:** OMXC25 +1,8 % uge. NOVO-B +0,37 % uge (−7,3 % vs pub), RBREW +1,54 % uge (+20,5 % vs pub), FLS.CO +2,13 % uge (+2,1 % vs pub). **Tre CPH-navne** aktive.

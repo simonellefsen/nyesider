@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+  <style>
+    .title { font: bold 14px sans-serif; fill: #333; }
+    .axis-label { font: 10px sans-serif; fill: #666; }
+    .price-line { fill: none; stroke: #0D1B2A; stroke-width: 1.5; }
+    .high-marker { fill: #C9A227; }
+    .annotation { font: 9px sans-serif; fill: #333; }
+  </style>
+  <rect width="600" height="300" fill="#FAFAFA"/>
+  <text x="300" y="20" text-anchor="middle" class="title">OBX − 1 år (lukke)</text>
+  
+  <text x="55" y="253" text-anchor="end" class="axis-label">1.600</text>
+  <line x1="60" y1="250" x2="580" y2="250" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="55" y="203" text-anchor="end" class="axis-label">1.700</text>
+  <line x1="60" y1="200" x2="580" y2="200" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="55" y="153" text-anchor="end" class="axis-label">1.800</text>
+  <line x1="60" y1="150" x2="580" y2="150" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="55" y="103" text-anchor="end" class="axis-label">1.900</text>
+  <line x1="60" y1="100" x2="580" y2="100" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="55" y="53" text-anchor="end" class="axis-label">2.000</text>
+  <line x1="60" y1="50" x2="580" y2="50" stroke="#E0E0E0" stroke-width="0.5"/>
+  
+  <text x="85" y="285" text-anchor="middle" class="axis-label">Jan 26</text>
+  <text x="145" y="285" text-anchor="middle" class="axis-label">Feb</text>
+  <text x="205" y="285" text-anchor="middle" class="axis-label">Mar</text>
+  <text x="265" y="285" text-anchor="middle" class="axis-label">Apr</text>
+  <text x="325" y="285" text-anchor="middle" class="axis-label">Maj</text>
+  <text x="385" y="285" text-anchor="middle" class="axis-label">Jul</text>
+  <text x="445" y="285" text-anchor="middle" class="axis-label">Sep</text>
+  <text x="505" y="285" text-anchor="middle" class="axis-label">Nov</text>
+  <text x="565" y="285" text-anchor="middle" class="axis-label">Dec</text>
+  
+  <!-- Price path: OBX from ~1597 (Dec 2025) to 2065.97 (Dec 2026) -->
+  <!-- Y scale: 1600=250, 2066=15 (approx), so 466 points = 235 pixels, ~0.5 px per point -->
+  <path d="M 60 248 L 70 245 L 80 235 L 90 230 L 100 225 L 110 215 L 120 205 L 130 195 L 140 185 L 150 175 L 160 165 L 170 155 L 180 145 L 190 140 L 200 145 L 210 155 L 220 150 L 230 145 L 240 140 L 250 150 L 260 155 L 270 160 L 280 155 L 290 150 L 300 145 L 310 140 L 320 145 L 330 150 L 340 155 L 350 150 L 360 145 L 370 150 L 380 145 L 390 140 L 400 125 L 410 110 L 420 95 L 430 100 L 440 95 L 450 85 L 460 80 L 470 75 L 480 80 L 490 85 L 500 95 L 510 90 L 520 85 L 530 75 L 540 65 L 550 55 L 560 45 L 570 35 L 580 18" class="price-line"/>
+  
+  <!-- 52w high marker at 2066.29 on Dec 23 -->
+  <circle cx="580" cy="18" r="5" class="high-marker"/>
+  <text x="580" y="38" text-anchor="end" class="annotation" fill="#C9A227">52w høj: 2.066,29</text>
+  
+  <!-- Current close at 2065.97 -->
+  <circle cx="580" cy="18" r="3" fill="#0D1B2A"/>
+  <text x="535" y="15" text-anchor="end" class="annotation">Lukke: 2.065,97</text>
+  
+  <!-- Year start annotation -->
+  <circle cx="70" cy="245" r="3" fill="#888888"/>
+  <text x="85" y="260" text-anchor="start" class="annotation" fill="#888888">30. dec 2025: 1.597,87</text>
+  
+  <text x="300" y="295" text-anchor="middle" class="axis-label">Kilde: Yahoo Finance, lukke 23. dec 2026. År til dato: +29,3 %</text>
+</svg>
