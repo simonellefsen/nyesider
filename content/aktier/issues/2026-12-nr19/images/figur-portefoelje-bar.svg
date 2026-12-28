@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420">
+  <rect width="500" height="420" fill="#f8f9fa"/>
+  <text x="250" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#333333" font-weight="bold">25 aktive kandidater — performance vs publikation</text>
+  <line x1="200" y1="40" x2="200" y2="380" stroke="#cccccc" stroke-width="1"/>
+  <line x1="60" y1="380" x2="460" y2="380" stroke="#cccccc" stroke-width="1"/>
+  <text x="195" y="395" text-anchor="end" font-family="Arial, sans-serif" font-size="9" fill="#666666">0 %</text>
+  <text x="280" y="395" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666666">+20 %</text>
+  <text x="360" y="395" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666666">+40 %</text>
+  <text x="120" y="395" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666666">−10 %</text>
+  
+  <!-- WKL.AS +47.77% -->
+  <rect x="200" y="45" width="191" height="11" fill="#40826D"/>
+  <text x="55" y="54" font-family="Arial, sans-serif" font-size="9" fill="#333333">WKL.AS</text>
+  <text x="396" y="54" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+47,77 %</text>
+  
+  <!-- SAN.PA +36.12% -->
+  <rect x="200" y="58" width="144" height="11" fill="#40826D"/>
+  <text x="55" y="67" font-family="Arial, sans-serif" font-size="9" fill="#333333">SAN.PA</text>
+  <text x="349" y="67" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+36,12 %</text>
+  
+  <!-- CAP.PA +26.09% -->
+  <rect x="200" y="71" width="104" height="11" fill="#40826D"/>
+  <text x="55" y="80" font-family="Arial, sans-serif" font-size="9" fill="#333333">CAP.PA</text>
+  <text x="309" y="80" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+26,09 %</text>
+  
+  <!-- PHIA.AS +23.96% -->
+  <rect x="200" y="84" width="96" height="11" fill="#40826D"/>
+  <text x="55" y="93" font-family="Arial, sans-serif" font-size="9" fill="#333333">PHIA.AS</text>
+  <text x="301" y="93" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+23,96 %</text>
+  
+  <!-- RBREW.CO +20.52% -->
+  <rect x="200" y="97" width="82" height="11" fill="#40826D"/>
+  <text x="55" y="106" font-family="Arial, sans-serif" font-size="9" fill="#333333">RBREW</text>
+  <text x="287" y="106" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+20,52 %</text>
+  
+  <!-- AD.AS +19.46% -->
+  <rect x="200" y="110" width="78" height="11" fill="#40826D"/>
+  <text x="55" y="119" font-family="Arial, sans-serif" font-size="9" fill="#333333">AD.AS</text>
+  <text x="283" y="119" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+19,46 %</text>
+  
+  <!-- ORK.OL +19.12% -->
+  <rect x="200" y="123" width="76" height="11" fill="#40826D"/>
+  <text x="55" y="132" font-family="Arial, sans-serif" font-size="9" fill="#333333">ORK.OL</text>
+  <text x="281" y="132" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+19,12 %</text>
+  
+  <!-- BALD-B.ST +18.28% -->
+  <rect x="200" y="136" width="73" height="11" fill="#40826D"/>
+  <text x="55" y="145" font-family="Arial, sans-serif" font-size="9" fill="#333333">BALD-B</text>
+  <text x="278" y="145" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+18,28 %</text>
+  
+  <!-- UPS +16.22% -->
+  <rect x="200" y="149" width="65" height="11" fill="#40826D"/>
+  <text x="55" y="158" font-family="Arial, sans-serif" font-size="9" fill="#333333">UPS</text>
+  <text x="270" y="158" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+16,22 %</text>
+  
+  <!-- LOW +15.91% -->
+  <rect x="200" y="162" width="64" height="11" fill="#40826D"/>
+  <text x="55" y="171" font-family="Arial, sans-serif" font-size="9" fill="#333333">LOW</text>
+  <text x="269" y="171" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+15,91 %</text>
+  
+  <!-- CCL +15.79% -->
+  <rect x="200" y="175" width="63" height="11" fill="#40826D"/>
+  <text x="55" y="184" font-family="Arial, sans-serif" font-size="9" fill="#333333">CCL</text>
+  <text x="268" y="184" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+15,79 %</text>
+  
+  <!-- ACN +13.50% -->
+  <rect x="200" y="188" width="54" height="11" fill="#40826D"/>
+  <text x="55" y="197" font-family="Arial, sans-serif" font-size="9" fill="#333333">ACN</text>
+  <text x="259" y="197" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+13,50 %</text>
+  
+  <!-- TMUS +10.52% -->
+  <rect x="200" y="201" width="42" height="11" fill="#40826D"/>
+  <text x="55" y="210" font-family="Arial, sans-serif" font-size="9" fill="#333333">TMUS</text>
+  <text x="247" y="210" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+10,52 %</text>
+  
+  <!-- PEP +10.34% -->
+  <rect x="200" y="214" width="41" height="11" fill="#40826D"/>
+  <text x="55" y="223" font-family="Arial, sans-serif" font-size="9" fill="#333333">PEP</text>
+  <text x="246" y="223" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+10,34 %</text>
+  
+  <!-- CMCSA +8.57% -->
+  <rect x="200" y="227" width="34" height="11" fill="#40826D"/>
+  <text x="55" y="236" font-family="Arial, sans-serif" font-size="9" fill="#333333">CMCSA</text>
+  <text x="239" y="236" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+8,57 %</text>
+  
+  <!-- DTE.DE +7.60% -->
+  <rect x="200" y="240" width="30" height="11" fill="#40826D"/>
+  <text x="55" y="249" font-family="Arial, sans-serif" font-size="9" fill="#333333">DTE.DE</text>
+  <text x="235" y="249" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+7,60 %</text>
+  
+  <!-- PYPL +6.54% -->
+  <rect x="200" y="253" width="26" height="11" fill="#40826D"/>
+  <text x="55" y="262" font-family="Arial, sans-serif" font-size="9" fill="#333333">PYPL</text>
+  <text x="231" y="262" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+6,54 %</text>
+  
+  <!-- PRX.AS +6.13% -->
+  <rect x="200" y="266" width="25" height="11" fill="#40826D"/>
+  <text x="55" y="275" font-family="Arial, sans-serif" font-size="9" fill="#333333">PRX.AS</text>
+  <text x="230" y="275" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+6,13 %</text>
+  
+  <!-- TEL.OL +5.68% -->
+  <rect x="200" y="279" width="23" height="11" fill="#40826D"/>
+  <text x="55" y="288" font-family="Arial, sans-serif" font-size="9" fill="#333333">TEL.OL</text>
+  <text x="228" y="288" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+5,68 %</text>
+  
+  <!-- GLE.PA +3.14% -->
+  <rect x="200" y="292" width="13" height="11" fill="#40826D"/>
+  <text x="55" y="301" font-family="Arial, sans-serif" font-size="9" fill="#333333">GLE.PA</text>
+  <text x="218" y="301" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+3,14 %</text>
+  
+  <!-- INTU +3.13% -->
+  <rect x="200" y="305" width="13" height="11" fill="#40826D"/>
+  <text x="55" y="314" font-family="Arial, sans-serif" font-size="9" fill="#333333">INTU</text>
+  <text x="218" y="314" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+3,13 %</text>
+  
+  <!-- FLS.CO +2.13% -->
+  <rect x="200" y="318" width="9" height="11" fill="#40826D"/>
+  <text x="55" y="327" font-family="Arial, sans-serif" font-size="9" fill="#333333">FLS.CO</text>
+  <text x="214" y="327" font-family="Arial, sans-serif" font-size="9" fill="#40826D">+2,13 %</text>
+  
+  <!-- SGO.PA −2.18% -->
+  <rect x="191" y="331" width="9" height="11" fill="#ff4444"/>
+  <text x="55" y="340" font-family="Arial, sans-serif" font-size="9" fill="#333333">SGO.PA</text>
+  <text x="186" y="340" font-family="Arial, sans-serif" font-size="9" fill="#ff4444">−2,18 %</text>
+  
+  <!-- NOVO-B.CO −7.29% -->
+  <rect x="171" y="344" width="29" height="11" fill="#ff4444"/>
+  <text x="55" y="353" font-family="Arial, sans-serif" font-size="9" fill="#333333">NOVO-B</text>
+  <text x="166" y="353" font-family="Arial, sans-serif" font-size="9" fill="#ff4444">−7,29 %</text>
+  
+  <!-- YAR.OL −9.36% -->
+  <rect x="163" y="357" width="37" height="11" fill="#ff4444"/>
+  <text x="55" y="366" font-family="Arial, sans-serif" font-size="9" fill="#333333">YAR.OL</text>
+  <text x="158" y="366" font-family="Arial, sans-serif" font-size="9" fill="#ff4444">−9,36 %</text>
+  
+  <text x="250" y="412" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#666666">Kilde: Yahoo Finance, lukke 23./24. dec 2026. Snit: +12,71 %. 22 af 25 i plus.</text>
+</svg>

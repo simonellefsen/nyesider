@@ -1,0 +1,202 @@
+{
+  "magazine": "aktier",
+  "issue": "2026-12-nr19",
+  "issueTheme": "Juleugen løfter næsten alt: 24 af 25 stiger, Oslo lukker på årets højeste — ingen nye kandidater",
+  "budget": {
+    "articles": 7,
+    "wordsPerArticle": [300, 1000],
+    "targetPages": 10,
+    "note": "Ingen invalidationer. Ingen nye kandidater. 25 aktive uændret. Kort juleuge, men grøn: S&P +1,78 %, OBX lukkede i 2.065,97 (højeste i 1-års serien). Handelsvåbenhvile forlænget, chip-eksportlov vedtaget. HPE på radaren."
+  },
+  "opgaver": [
+    {
+      "slug": "leder",
+      "order": 1,
+      "section": "Leder",
+      "brief": {
+        "angle": "Kort juleuge, grøn uge. S&P +1,78 %, STOXX 600 +2,31 %, OBX 2.065,97 (1-års top). 24/25 aktive steg. Ingen invalidationer. Ingen nye kandidater — vi venter hellere. 25 aktive uændret.",
+        "words": [300, 380],
+        "mustCite": 0,
+        "format": "leder"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 340,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-28",
+        "citations": 0,
+        "editorNote": "Editor-led. Ingen eksterne kilder, alle tal fra editoren leverede data."
+      }
+    },
+    {
+      "slug": "markedet",
+      "order": 2,
+      "section": "Markedet",
+      "brief": {
+        "angle": "USA: S&P +1,78 % til 7.430,93, Nasdaq +1,20 %, SMH −4,67 %. Europa: STOXX 600 +2,31 % til 658,61 (6. stigningsdag), DAX +3,30 %. Norden: OBX 2.065,97 (+2,71 %), OMXC25 +1,80 %. VIX 14,82 (−14,78 %). Chip-eksportlov + handelsvåbenhvile.",
+        "words": [550, 650],
+        "mustCite": 7,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 600,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-28",
+        "citations": 7,
+        "editorNote": "Editor-led. CNBC, Morningstar, dpa citeret."
+      }
+    },
+    {
+      "slug": "tallet",
+      "order": 3,
+      "section": "Tallet",
+      "brief": {
+        "angle": "+29,3 % — OBX' stigning år til dato. Fra 1.597,87 (30. dec 2025) til 2.065,97 (23. dec 2026). Højeste lukkekurs i 1-års serien. Forbehold: OBX er totalafkastindeks.",
+        "words": [400, 500],
+        "mustCite": 1,
+        "format": "tallet"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 450,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-28",
+        "citations": 1,
+        "editorNote": "Editor-led. Euronext citeret."
+      }
+    },
+    {
+      "slug": "portefoeljen",
+      "order": 4,
+      "section": "Porteføljen",
+      "brief": {
+        "angle": "0 invalidationer, alle 25 aktive holdt! SGO.PA +3,57 % til €73,66, nu +5,2 % over exit. PRX.AS +6,13 % (ugens bedste). CCL −2,37 % (eneste fald). 25 aktive +12,7 % snit vs pub, 22/25 i plus. Uge +2,41 % vs SPY +1,77 %.",
+        "words": [900, 1050],
+        "mustCite": 5,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 980,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-28",
+        "citations": 5,
+        "editorNote": "Editor-led. Sonepar, Yahoo Finance, CNBC, Ahold Delhaize, Prnewswire citeret."
+      }
+    },
+    {
+      "slug": "etferne",
+      "order": 5,
+      "section": "ETF'erne",
+      "brief": {
+        "angle": "SPY $740,23 (+1,77 % uge), QQQ $680,84 (+0,43 %), SMH $448,65 (−4,67 %). OBX/OSEBX på 52w-toppen. Stadig ingen anbefaling: SPY har ikke højere lav endnu.",
+        "words": [300, 380],
+        "mustCite": 0,
+        "format": "feature"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 350,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-28",
+        "citations": 0,
+        "editorNote": "Editor-led. Alle tal fra editoren leverede data."
+      }
+    },
+    {
+      "slug": "folgelisten",
+      "order": 6,
+      "section": "Rygtebørsen",
+      "brief": {
+        "angle": "NVDA +0,43 % afventer. DG.PA afvist (nedjusterede). GIS afventer (ny CEO). BOL.ST afventer (ingen base). HII følger. AAK.ST følger. HPE ny på radaren. No-re-entry: 7 navne.",
+        "words": [650, 780],
+        "mustCite": 7,
+        "format": "rygteboersen"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 720,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-28",
+        "citations": 7,
+        "editorNote": "Editor-led. Kiplinger, Semafor, Vinci, General Mills, Boliden, HII, Morningstar, StockAnalysis citeret."
+      }
+    },
+    {
+      "slug": "bagsnit",
+      "order": 7,
+      "section": "Bagsnit",
+      "brief": {
+        "angle": "Selvkritik: +2,41 % vs SPY +1,77 %, men tynd uge og exited navne steg +3,07 %. Nytårskalender. Kommende regnskaber. Disclaimer.",
+        "words": [380, 460],
+        "mustCite": 2,
+        "format": "bagsnit"
+      },
+      "writer": {
+        "byline": null,
+        "model": "editor-led",
+        "fallback": null
+      },
+      "receipt": {
+        "words": 420,
+        "costUSD": null,
+        "draft": null
+      },
+      "verdict": {
+        "status": "rewritten-by-editor",
+        "checkedAt": "2026-12-28",
+        "citations": 2,
+        "editorNote": "Editor-led. Market Open, Pareto citeret. Disclaimer + selvkritik."
+      }
+    }
+  ]
+}

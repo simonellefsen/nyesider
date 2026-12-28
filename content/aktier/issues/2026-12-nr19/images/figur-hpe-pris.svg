@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+  <style>
+    .title { font: bold 14px sans-serif; fill: #333; }
+    .axis-label { font: 10px sans-serif; fill: #666; }
+    .price-line { fill: none; stroke: #0D1B2A; stroke-width: 1.5; }
+    .high-marker { fill: #C9A227; }
+    .level-line { stroke: #40826D; stroke-width: 1; stroke-dasharray: 4,2; }
+    .annotation { font: 9px sans-serif; fill: #333; }
+  </style>
+  <rect width="600" height="300" fill="#FAFAFA"/>
+  <text x="300" y="20" text-anchor="middle" class="title">HPE − 1 år (lukke, USD)</text>
+  
+  <text x="55" y="253" text-anchor="end" class="axis-label">$20</text>
+  <line x1="60" y1="250" x2="580" y2="250" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="55" y="203" text-anchor="end" class="axis-label">$35</text>
+  <line x1="60" y1="200" x2="580" y2="200" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="55" y="153" text-anchor="end" class="axis-label">$50</text>
+  <line x1="60" y1="150" x2="580" y2="150" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="55" y="103" text-anchor="end" class="axis-label">$65</text>
+  <line x1="60" y1="100" x2="580" y2="100" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="55" y="53" text-anchor="end" class="axis-label">$80</text>
+  <line x1="60" y1="50" x2="580" y2="50" stroke="#E0E0E0" stroke-width="0.5"/>
+  
+  <text x="85" y="285" text-anchor="middle" class="axis-label">Jan 26</text>
+  <text x="145" y="285" text-anchor="middle" class="axis-label">Feb</text>
+  <text x="205" y="285" text-anchor="middle" class="axis-label">Apr</text>
+  <text x="265" y="285" text-anchor="middle" class="axis-label">Jun</text>
+  <text x="325" y="285" text-anchor="middle" class="axis-label">Aug</text>
+  <text x="385" y="285" text-anchor="middle" class="axis-label">Sep</text>
+  <text x="445" y="285" text-anchor="middle" class="axis-label">Okt</text>
+  <text x="505" y="285" text-anchor="middle" class="axis-label">Nov</text>
+  <text x="565" y="285" text-anchor="middle" class="axis-label">Dec</text>
+  
+  <!-- Price path: HPE from ~$24 (Dec 2025) to peak ~$73.56 to $50.92 (Dec 2026) -->
+  <!-- Y scale: $20=250, $80=50, so $60 range = 200 pixels, ~3.33 px per dollar -->
+  <path d="M 60 236 L 80 240 L 100 245 L 120 230 L 140 200 L 160 180 L 180 170 L 200 150 L 220 140 L 240 130 L 260 100 L 280 90 L 300 70 L 320 60 L 340 55 L 360 70 L 380 90 L 400 80 L 420 110 L 440 130 L 460 155 L 480 220 L 500 230 L 520 200 L 540 175 L 560 160 L 580 148" class="price-line"/>
+  
+  <!-- 52w high marker at $73.56 (around Aug-Sep) -->
+  <circle cx="340" cy="55" r="5" class="high-marker"/>
+  <text x="340" y="45" text-anchor="middle" class="annotation" fill="#C9A227">52w høj: $73,56</text>
+  
+  <!-- Higher low reference at $41.45 (Dec 14) -->
+  <line x1="60" y1="221" x2="580" y2="221" class="level-line"/>
+  <text x="575" y="230" text-anchor="end" class="annotation" fill="#40826D">14. dec højere lav: $41,45</text>
+  
+  <!-- Nov bund at $40.19 -->
+  <circle cx="480" cy="230" r="4" fill="#888888"/>
+  <text x="480" y="245" text-anchor="middle" class="annotation" fill="#888888">24. nov bund: $40,19</text>
+  
+  <!-- Current close -->
+  <circle cx="580" cy="148" r="4" fill="#0D1B2A"/>
+  <text x="575" y="138" text-anchor="end" class="annotation">Lukke: $50,92</text>
+  
+  <text x="300" y="295" text-anchor="middle" class="axis-label">Kilde: Yahoo Finance, lukke 24. dec 2026. År til dato: +112,0 %</text>
+</svg>
